@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Dreamwave Radio - Sleep Sounds, White Noise &amp; Ambient Mixer for iPhone &amp; iPad</title>
-<meta name="description" content="Blend up to three of 34 ambient sounds into your own mix and drift off on a fading sleep timer. Five ready-made mixes, a cover for every mix, and Siri in nine languages. Buy once, keep forever. No subscription, no account, no tracking, nothing leaves your device.">
+<meta name="description" content="Blend up to three of 34 ambient sounds into your own mix and drift off on a fading sleep timer. Five ready-made mixes with covers, Siri in nine languages, zero data collection.">
 <meta property="og:site_name" content="Dreamwave Radio">
 <meta property="og:title" content="Dreamwave Radio - Mix your own night">
-<meta property="og:description" content="Layer rain over a fireplace. Put a fan under a night train. 34 sleep sounds, five ready-made mixes with covers, a fading timer and night mode for iPhone and iPad. Buy once, keep forever. No subscription, no ads, no in-app purchases.">
-<meta property="og:image" content="https://aloth.github.io/dreamwave-radio/img/og-card.png">
+<meta property="og:description" content="Layer rain over a fireplace. Put a fan under a night train. 34 sleep sounds, five ready-made mixes with covers, a fading timer and night mode for iPhone and iPad. Zero data collection.">
+<meta property="og:image" content="https://aloth.github.io/dreamwave-radio/assets/social-preview.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Dreamwave Radio - sleep sounds, white noise and ambient mixer for iPhone and iPad">
@@ -19,12 +19,14 @@
 <meta name="twitter:site" content="@xlth">
 <meta name="twitter:creator" content="@xlth">
 <meta name="twitter:title" content="Dreamwave Radio - Mix your own night">
-<meta name="twitter:description" content="Layer rain over a fireplace. Put a fan under a night train. 34 sleep sounds, five ready-made mixes with covers, a fading timer and night mode for iPhone and iPad. Buy once, keep forever. No subscription, no ads, no in-app purchases.">
-<meta name="twitter:image" content="https://aloth.github.io/dreamwave-radio/img/og-card.png">
+<meta name="twitter:description" content="Layer rain over a fireplace. Put a fan under a night train. 34 sleep sounds, five ready-made mixes with covers, a fading timer and night mode for iPhone and iPad.">
+<meta name="twitter:image" content="https://aloth.github.io/dreamwave-radio/assets/social-preview.jpg">
 <meta name="twitter:image:alt" content="Dreamwave Radio - sleep sounds, white noise and ambient mixer for iPhone and iPad">
 <meta name="apple-itunes-app" content="app-id=6790789119">
 <meta name="theme-color" content="#0a0810">
 <link rel="canonical" href="https://aloth.github.io/dreamwave-radio/">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -39,21 +41,27 @@ body{font-family:'Inter',system-ui,-apple-system,sans-serif;background:var(--nig
 a{color:inherit}
 
 /* Hero */
-.hero{background:linear-gradient(165deg,#1a1430 0%,#0d0a1a 55%,#05040a 100%);min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:80px 24px 60px;position:relative;overflow:hidden}
-.hero::before{content:'';position:absolute;top:-10%;left:50%;transform:translateX(-50%);width:120vw;height:70vh;background:radial-gradient(ellipse at 50% 50%,rgba(255,149,64,0.13) 0%,transparent 62%);pointer-events:none}
+.hero{background:linear-gradient(165deg,#1a1430 0%,#0d0a1a 55%,#05040a 100%);min-height:auto;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 24px 44px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-10%;left:50%;transform:translateX(-50%);width:min(1000px,100%);height:70vh;background:radial-gradient(ellipse at 50% 50%,rgba(255,149,64,0.14) 0%,transparent 62%);pointer-events:none}
 .hero>*{position:relative;z-index:1}
-.hero-badge{display:inline-flex;align-items:center;gap:7px;background:rgba(255,255,255,0.06);backdrop-filter:blur(10px);border-radius:20px;padding:7px 17px;font-size:13px;font-weight:600;color:var(--muted);margin-bottom:28px;border:1px solid rgba(255,255,255,0.1)}
-.hero h1{font-size:clamp(2.1rem,6.5vw,3.8rem);font-weight:800;line-height:1.08;margin-bottom:20px;letter-spacing:-0.03em}
+.brand-lockup{display:inline-flex;align-items:center;gap:12px;margin-bottom:14px}
+.app-icon{width:56px;height:56px;border-radius:14px;box-shadow:0 12px 32px rgba(0,0,0,0.55),0 0 0 1px rgba(255,255,255,0.08)}
+.brand-name{font-size:20px;font-weight:700;letter-spacing:-0.015em;color:#fff}
+.hero-badge{display:inline-flex;align-items:center;gap:7px;background:rgba(255,255,255,0.07);backdrop-filter:blur(10px);border-radius:20px;padding:6px 15px;font-size:12.5px;font-weight:600;color:rgba(244,241,248,0.82);margin-bottom:14px;border:1px solid rgba(255,255,255,0.12)}
+.hero h1{font-size:clamp(2rem,5.4vw,3.3rem);font-weight:800;line-height:1.08;margin-bottom:14px;letter-spacing:-0.03em}
 .hero h1 span{background:linear-gradient(135deg,var(--cream),var(--ember));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.hero p{font-size:clamp(1rem,2.5vw,1.22rem);color:var(--muted);max-width:580px;line-height:1.65;margin:0 auto 18px}
-.hero-tagline{font-size:0.95rem!important;color:rgba(255,222,168,0.85)!important;font-weight:600!important;margin-bottom:36px!important}
-.app-icon{width:150px;height:150px;border-radius:33px;box-shadow:0 24px 70px rgba(0,0,0,0.6),0 0 0 1px rgba(255,255,255,0.07);margin-bottom:34px}
-.status-pill{display:inline-block;background:rgba(255,149,64,0.13);border:1px solid rgba(255,149,64,0.32);color:var(--cream);border-radius:24px;padding:11px 24px;font-size:0.93rem;font-weight:600}
-.appstore{display:inline-block;transition:transform .2s}
+.hero p{font-size:clamp(0.98rem,2.2vw,1.15rem);color:rgba(244,241,248,0.74);max-width:580px;line-height:1.6;margin:0 auto 14px}
+.hero-tagline{font-size:0.9rem!important;color:rgba(255,222,168,0.9)!important;font-weight:600!important;max-width:680px!important;text-wrap:balance;margin-bottom:22px!important}
+.hero-cta{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.appstore{display:inline-flex;align-items:center;transition:transform .2s}
 .appstore:hover{transform:scale(1.04)}
-.appstore img{height:56px;width:auto;display:block}
-.price-line{font-size:0.95rem;color:var(--cream);font-weight:600;margin-top:16px}
-.price-line span{color:var(--muted);font-weight:400}
+.appstore img{height:50px;width:auto;display:block}
+.btn-ghost{display:inline-flex;align-items:center;height:50px;padding:0 20px;border-radius:10px;background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.18);color:#f4f1f8;font-weight:600;font-size:14.5px;text-decoration:none;transition:border-color .15s,transform .15s}
+.btn-ghost:hover{border-color:var(--ember);transform:translateY(-1px)}
+.price-line{font-size:0.9rem!important;color:var(--cream)!important;font-weight:600;margin-top:0!important;margin-bottom:24px!important}
+.price-line span{color:rgba(244,241,248,0.72);font-weight:400}
+.hero-devices{display:block;max-width:min(760px,100%);width:100%;height:auto;margin:0 auto}
+@media(max-width:600px){.hero{padding:26px 16px 28px}.app-icon{width:46px;height:46px;border-radius:11px}.brand-name{font-size:18px}.appstore img{height:44px}.btn-ghost{height:44px;padding:0 16px;font-size:14px}.hero-tagline{margin-bottom:16px!important}.price-line{margin-bottom:18px!important}}
 
 /* Sections */
 section{padding:88px 24px}
@@ -139,7 +147,7 @@ footer p{margin-bottom:9px}
   "description": "Blend up to three of 34 ambient sounds into your own mix and drift off on a fading sleep timer. Five ready-made mixes, a cover for every mix, and Siri in nine languages. No account, no tracking, nothing leaves your device.",
   "softwareVersion": "2.0",
   "datePublished": "2026-11-16",
-  "image": "https://raw.githubusercontent.com/aloth/dreamwave-radio/main/assets/images/dreamwave-radio-icon.png",
+  "image": "https://aloth.github.io/dreamwave-radio/assets/social-preview.jpg",
   "url": "https://aloth.github.io/dreamwave-radio/",
   "downloadUrl": "https://apps.apple.com/app/id6790789119",
   "author": { "@type": "Person", "name": "Alexander Loth", "url": "https://alexloth.com" }
@@ -205,15 +213,22 @@ footer p{margin-bottom:9px}
 <body>
 
 <section class="hero">
-  <img src="https://raw.githubusercontent.com/aloth/dreamwave-radio/main/assets/images/dreamwave-radio-icon.png" alt="Dreamwave Radio app icon" class="app-icon">
+  <div class="brand-lockup">
+    <img src="assets/app-icon.png" alt="Dreamwave Radio app icon" class="app-icon" width="56" height="56">
+    <span class="brand-name">Dreamwave Radio</span>
+  </div>
   <div class="hero-badge">🌙 Sleep sounds for iPhone &amp; iPad</div>
-  <h1>Mix your<br><span>own night.</span></h1>
+  <h1>Mix your <span>own night.</span></h1>
   <p>Most sleep apps hand you a playlist. Dreamwave Radio hands you a mixing desk. Layer rain over a fireplace, put a fan under a night train, and set each level until it sounds like the room you actually want to fall asleep in.</p>
-  <p class="hero-tagline">34 sounds &middot; Five ready-made mixes &middot; A cover for every mix &middot; Ask Siri &middot; Fading sleep timer &middot; Zero data collection</p>
-  <a class="appstore" href="https://apps.apple.com/app/id6790789119" aria-label="Download Dreamwave Radio on the App Store">
-    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" width="168" height="56">
-  </a>
-  <p class="price-line">Buy once, keep forever. <span>No subscription, no ads, no in-app purchases.</span></p>
+  <p class="hero-tagline">34 sounds &middot; Five ready-made mixes &middot; Ask Siri &middot; Fading sleep timer &middot; Zero data&nbsp;collection</p>
+  <div class="hero-cta">
+    <a class="appstore" href="https://apps.apple.com/app/id6790789119" aria-label="Download Dreamwave Radio on the App Store">
+      <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" width="150" height="50">
+    </a>
+    <a class="btn-ghost" href="#sounds">Explore Sounds</a>
+  </div>
+  <p class="price-line">No account, no ads, no tracking. <span>Everything plays privately on your device.</span></p>
+  <img src="assets/hero-devices.png" alt="Dreamwave Radio on iPhone: saved mixes with covers, three-sound mixer with Rain on Tent, and fading sleep timer" class="hero-devices" width="1160" height="858" loading="eager">
 </section>
 
 <section class="mix">
@@ -323,7 +338,7 @@ footer p{margin-bottom:9px}
   </div>
 </section>
 
-<section class="library">
+<section class="library" id="sounds">
   <h2>Thirty-four sounds</h2>
   <p class="subtitle">Six categories, from pure noise to a train passing in the dark.</p>
   <div class="cat">
@@ -377,7 +392,7 @@ footer p{margin-bottom:9px}
     <div class="privacy-item"><span class="check">✓</span><span><strong>No health or sleep data.</strong> HealthKit is never accessed.</span></div>
     <div class="privacy-item"><span class="check">✓</span><span><strong>Your settings stay on device</strong> and are deleted with the app.</span></div>
   </div>
-  <p style="margin-top:34px"><a href="https://github.com/aloth/dreamwave-radio/blob/main/privacy_policy.md" style="color:var(--cream)">Read the full Privacy Policy →</a></p>
+  <p style="margin-top:34px"><a href="privacy.html" style="color:var(--cream)">Read the full Privacy Policy &rarr;</a></p>
 </section>
 
 <section class="faq">
@@ -396,8 +411,8 @@ footer p{margin-bottom:9px}
 <section class="cta">
   <div class="moon">🌙</div>
   <h2>For quieter nights</h2>
-  <p>Buy once, keep forever. No subscription, no ads, no in-app purchases.</p>
-  <p class="platforms">Every sound included, and every future one · Requires iOS 17 or later · iPhone and iPad · Nine languages</p>
+  <p>No account, no ads, no tracking. Everything stays on your device.</p>
+  <p class="platforms">34 ambient sounds &middot; Requires iOS 17 or later &middot; iPhone and iPad &middot; Nine languages</p>
   <a class="appstore" href="https://apps.apple.com/app/id6790789119" aria-label="Download Dreamwave Radio on the App Store" style="margin-bottom:26px">
     <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" width="168" height="56">
   </a>
@@ -416,7 +431,7 @@ footer p{margin-bottom:9px}
     <a href="mailto:support@alexloth.com?subject=Dreamwave%20Radio">Email support</a>
   </p>
   <p>
-    <a href="https://github.com/aloth/dreamwave-radio/blob/main/privacy_policy.md">Privacy Policy</a> ·
+    <a href="privacy.html">Privacy Policy</a> ·
     <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a> ·
     <a href="https://github.com/aloth/dreamwave-radio">GitHub</a>
   </p>

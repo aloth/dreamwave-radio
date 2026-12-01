@@ -1,10 +1,16 @@
 🇺🇸 [English](README.md) | 🇩🇪 [Deutsch](README_de.md) | 🇪🇸 [Español](README_es.md) | 🇫🇷 [Français](README_fr.md) | 🇮🇹 [Italiano](README_it.md) | 🇯🇵 [日本語](README_ja.md) | 🇳🇱 **Nederlands** | 🇧🇷 [Português](README_pt-BR.md) | 🇨🇳 [中文](README_zh-Hans.md)
 
-# Dreamwave Radio - Slaapgeluiden, witte ruis en ambient-mixer voor iPhone en iPad
+# <img src="docs/assets/app-icon.png" alt="" width="34" align="absmiddle"> Dreamwave Radio - Slaapgeluiden, witte ruis en ambient-mixer voor iPhone en iPad
 
 [![Platform](https://img.shields.io/badge/Platform-iOS_17+-lightgrey?logo=apple)](https://www.apple.com/nl/ios/)
 [![Swift](https://img.shields.io/badge/Swift-5.0-orange?logo=swift&logoColor=white)](https://swift.org)
 [![Privacy](https://img.shields.io/badge/Verzamelde_data-Geen-brightgreen)](privacy_policy.md)
+
+<p align="center">
+  <img src="docs/assets/hero-devices.png" alt="Dreamwave Radio on iPhone: saved mixes with covers, three-sound mixer, and fading sleep timer" width="760">
+</p>
+
+**[aloth.github.io/dreamwave-radio](https://aloth.github.io/dreamwave-radio/)** · **[Privacy Policy](https://aloth.github.io/dreamwave-radio/privacy.html)**
 
 **Meng omgevingsgeluiden tot je eigen mix en val in slaap op een timer. Geen account, geen tracking, niets verlaat je apparaat.**
 

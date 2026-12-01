@@ -1,10 +1,16 @@
 🇺🇸 **English** | 🇩🇪 [Deutsch](README_de.md) | 🇪🇸 [Español](README_es.md) | 🇫🇷 [Français](README_fr.md) | 🇮🇹 [Italiano](README_it.md) | 🇯🇵 [日本語](README_ja.md) | 🇳🇱 [Nederlands](README_nl.md) | 🇧🇷 [Português](README_pt-BR.md) | 🇨🇳 [中文](README_zh-Hans.md)
 
-# Dreamwave Radio - Sleep Sounds, White Noise & Ambient Mixer for iPhone & iPad
+# <img src="docs/assets/app-icon.png" alt="" width="34" align="absmiddle"> Dreamwave Radio - Sleep Sounds, White Noise & Ambient Mixer for iPhone & iPad
 
 [![Platform](https://img.shields.io/badge/Platform-iOS_17+-lightgrey?logo=apple)](https://www.apple.com/ios/)
 [![Swift](https://img.shields.io/badge/Swift-5.0-orange?logo=swift&logoColor=white)](https://swift.org)
 [![Privacy](https://img.shields.io/badge/Data_collected-None-brightgreen)](privacy_policy.md)
+
+<p align="center">
+  <img src="docs/assets/hero-devices.png" alt="Dreamwave Radio on iPhone: saved mixes with covers, three-sound mixer, and fading sleep timer" width="760">
+</p>
+
+**[aloth.github.io/dreamwave-radio](https://aloth.github.io/dreamwave-radio/)** · **[Privacy Policy](https://aloth.github.io/dreamwave-radio/privacy.html)**
 
 **Blend ambient sounds into your own mix and drift off on a timer. No account, no tracking, nothing leaves your device.**
 

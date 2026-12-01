@@ -1,10 +1,16 @@
 🇺🇸 [English](README.md) | 🇩🇪 [Deutsch](README_de.md) | 🇪🇸 [Español](README_es.md) | 🇫🇷 [Français](README_fr.md) | 🇮🇹 [Italiano](README_it.md) | 🇯🇵 [日本語](README_ja.md) | 🇳🇱 [Nederlands](README_nl.md) | 🇧🇷 [Português](README_pt-BR.md) | 🇨🇳 **中文**
 
-# Dreamwave Radio - 适用于 iPhone 和 iPad 的助眠声音、白噪声与环境混音器
+# <img src="docs/assets/app-icon.png" alt="" width="34" align="absmiddle"> Dreamwave Radio - 适用于 iPhone 和 iPad 的助眠声音、白噪声与环境混音器
 
 [![平台](https://img.shields.io/badge/平台-iOS_17+-lightgrey?logo=apple)](https://www.apple.com/cn/ios/)
 [![Swift](https://img.shields.io/badge/Swift-5.0-orange?logo=swift&logoColor=white)](https://swift.org)
 [![隐私](https://img.shields.io/badge/收集的数据-无-brightgreen)](privacy_policy.md)
+
+<p align="center">
+  <img src="docs/assets/hero-devices.png" alt="Dreamwave Radio on iPhone: saved mixes with covers, three-sound mixer, and fading sleep timer" width="760">
+</p>
+
+**[aloth.github.io/dreamwave-radio](https://aloth.github.io/dreamwave-radio/)** · **[Privacy Policy](https://aloth.github.io/dreamwave-radio/privacy.html)**
 
 **把环境声音混成你自己的一份，在定时器里入睡。没有账户，没有追踪，什么都不离开你的设备。**
 
