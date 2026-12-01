@@ -9,7 +9,7 @@ authors:
 version: "2.0"
 date-released: "2026-11-16"
 repository-code: "https://github.com/aloth/dreamwave-radio"
-url: "https://aloth.github.io/dreamwave-radio/"
+url: "https://dreamwave.alexloth.com/"
 abstract: >
   An iOS sleep-sound and white-noise app that layers up to three of 34 ambient sounds
   with independent volumes, with five ready-made mixes and a cover for every mix.

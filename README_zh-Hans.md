@@ -10,7 +10,7 @@
   <img src="docs/assets/hero-devices.png" alt="Dreamwave Radio on iPhone: saved mixes with covers, three-sound mixer, and fading sleep timer" width="760">
 </p>
 
-**[aloth.github.io/dreamwave-radio](https://aloth.github.io/dreamwave-radio/)** · **[Privacy Policy](https://aloth.github.io/dreamwave-radio/privacy.html)**
+**[dreamwave.alexloth.com](https://dreamwave.alexloth.com/)** · **[Privacy Policy](https://dreamwave.alexloth.com/privacy.html)**
 
 **把环境声音混成你自己的一份，在定时器里入睡。没有账户，没有追踪，什么都不离开你的设备。**
 
