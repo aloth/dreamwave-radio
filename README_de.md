@@ -1,78 +1,62 @@
-🇺🇸 [English](README.md) | 🇩🇪 **Deutsch** | 🇪🇸 [Español](README_es.md) | 🇫🇷 [Français](README_fr.md) | 🇮🇹 [Italiano](README_it.md) | 🇯🇵 [日本語](README_ja.md) | 🇳🇱 [Nederlands](README_nl.md) | 🇧🇷 [Português](README_pt-BR.md) | 🇨🇳 [中文](README_zh-Hans.md)
+🇺🇸 [English](README.md) | 🇩🇪 **Deutsch** | 🇪🇸 [Español](README_es.md) | 🇫🇷 [Français](README_fr.md) | 🇮🇹 [Italiano](README_it.md) | 🇯🇵 [日本語](README_ja.md) | 🇳🇱 [Nederlands](README_nl.md) | 🇧🇷 [Português](README_pt-BR.md) | 🇨🇳 [简体中文](README_zh-Hans.md) | 🇹🇼 [繁體中文](README_zh-Hant.md)
 
-# <img src="docs/assets/app-icon.png" alt="" width="34" align="absmiddle"> Dreamwave Radio - Einschlafgeräusche, weißes Rauschen & Ambient-Mixer für iPhone & iPad
+# <img src="docs/assets/app-icon.png" alt="" width="34" align="absmiddle"> Dreamwave Radio - Einschlafgeräusche, weißes Rauschen, Atmen & Meditation für iPhone & iPad
 
 [![Plattform](https://img.shields.io/badge/Plattform-iOS_17+-lightgrey?logo=apple)](https://www.apple.com/de/ios/)
 [![Swift](https://img.shields.io/badge/Swift-5.0-orange?logo=swift&logoColor=white)](https://swift.org)
 [![Datenschutz](https://img.shields.io/badge/Erhobene_Daten-Keine-brightgreen)](privacy_policy.md)
 
 <p align="center">
-  <img src="docs/assets/hero-devices.png" alt="Dreamwave Radio on iPhone: saved mixes with covers, three-sound mixer, and fading sleep timer" width="760">
+  <img src="docs/assets/hero-devices.png" alt="Dreamwave Radio auf dem iPhone: Ambient-Sound-Mixer, geführte Atemkugel und Meditations-Timer" width="760">
 </p>
 
-**[dreamwave.alexloth.com](https://dreamwave.alexloth.com/)** · **[Privacy Policy](https://dreamwave.alexloth.com/privacy.html)**
+**[dreamwave.alexloth.com](https://dreamwave.alexloth.com/)** · **[Datenschutzerklärung](https://dreamwave.alexloth.com/privacy.html)**
 
-**Mische Umgebungsgeräusche zu deinem eigenen Klangbild und schlafe mit dem Timer ein. Kein Konto, kein Tracking, nichts verlässt dein Gerät.**
+**Mische Umgebungsgeräusche zu deinem eigenen Mix, komm mit geführtem Atmen zur Ruhe, entspanne bei Meditation und Power Naps und wach sanft wieder auf. Kein Konto, kein Tracking, nichts verlässt dein Gerät.**
 
 [![Laden im App Store](https://img.shields.io/badge/Laden_im-App_Store-0d96f6?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/id6790789119)
 
-**Einmal kaufen, für immer behalten.** Kein Abo, keine Werbung, keine In-App-Käufe.
-
-Die meisten Schlaf-Apps geben dir eine feste Playlist und eine monatliche Rechnung. Dreamwave Radio gibt dir ein Mischpult. Leg Regen über ein Kaminfeuer, setz einen Ventilator unter einen Nachtzug und regle jede Ebene einzeln, bis es nach dem Raum klingt, in dem du wirklich einschlafen willst.
-
----
-
-## 🆕 Neu in 2.0
-
-- **Neuer Look:** Jeder Mix hat jetzt sein eigenes Cover. Der Mix, der gerade läuft, steht oben am Bildschirm, deine Mixe öffnen sich als Raster aus Covern, und das Cover leuchtet sanft hinter deinen Klängen.
-- **Traumwelten:** drei neue Klänge für den Abend und zum Konzentrieren: Neonhorizont, Mitternachtsdrone und Röhrenbrummen. Dazu zwei neue fertige Mixe, Neonküste und Mitternachtsregen.
-- **Siri in deiner Sprache:** Siri versteht dich jetzt in deiner Sprache. Sag zum Beispiel „Spiele Regen in Dreamwave“ oder „Gib mir mehr Zeit in Dreamwave“.
-- **Ein neues Icon,** und auf dem Homescreen heißt die App jetzt kurz Dreamwave.
-- **Deine Mixe bleiben deine:** Deine gesicherten Mixe bleiben, wie sie sind, und du kannst jedem ein eigenes Foto als Cover geben. Die neuen Mixe kommen dazu, solange Platz ist.
+**Kostenlos starten, optionales Dreamwave Pro.** Starte kostenlos mit 10 ausgewählten Klängen, 2-Spuren-Mixer, 60-Minuten-Einschlaf-Timer, Box-Atmung und einer 10-Minuten-Meditation. Mit Dreamwave Pro (Monatsabo, Jahresabo mit 7 Tagen kostenlosem Test oder einmaligem Lifetime-Kauf) schaltest du alles frei. Dreamwave Radio vor Version 2.1 gekauft? Alles, was du gekauft hast, bleibt für dich dauerhaft und ohne Zusatzkosten erhalten.
 
 ---
 
 ## ✨ Was die App anders macht
 
-### 🎚️ Bis zu drei Klänge gleichzeitig mischen
+### 🎚️ Dein Mix, dein Abend
 
-Keine Playlist - eine Mischung. Hefte bis zu drei Sender an und regle jede Ebene einzeln. Regen aufs Zelt über fernem Gewitter. Nachtwind unter einem Kaminfeuer. Die Kombination ist der Punkt.
+Keine feste Playlist - ein Mischpult. Leg Regen aufs Zelt über fernes Gewitter, setz ein Kaminfeuer unter einen Nachtzug und regle jede Ebene einzeln, bis es nach dem Raum klingt, in dem du wirklich einschlafen willst. Mische 2 Spuren kostenlos, 3 als Early Adopter oder bis zu 6 Spuren mit Dreamwave Pro.
 
-### 💾 Mixe mit einem Tipp
+### 🫧 Geführtes Atmen mit Haptik-Takt
 
-Starte mit fünf fertigen Mixen: Regennacht, Fokus, Sanft einschlafen, Neonküste und Mitternachtsregen. Oder sichere deinen eigenen: Hefte bis zu drei Klänge an, regle jede Ebene und tippe auf das Lesezeichen neben Play. Jeder Mix hat sein eigenes Cover, und jedem gesicherten Mix kannst du ein eigenes Foto geben. Deine Mixe öffnen sich als Raster aus Covern, und ein Tipp holt jeden davon zurück, samt Lautstärken.
+Box-Atmung, 4-7-8 Schlaf, Kohärent und Ruhe-Seufzer mit einer ruhig leuchtenden Kugel und sanftem Haptik-Takt, damit du die Augen geschlossen lassen kannst. Dein Ambient-Mix läuft auf Wunsch leise im Hintergrund weiter, während du atmest.
 
-### 📚 Für Fokus und Lernen
+### 🪷 Meditation & Power Nap
 
-Dieselben Klänge helfen auch tagsüber. Braunes Rauschen unter Regen am Fenster überdeckt Gespräche im Großraumbüro, im Café oder in der WG, damit du dich konzentrieren, lernen oder lesen kannst.
+Ein ruhiger Meditations-Timer mit sanften Klangschalen und optionalen Intervallglocken sowie Power Naps von 15, 20 oder 30 Minuten, bei denen deine Einschlafklänge kurz vor dem Weckklang leise ausblenden.
+
+### 🌅 Sanfter Wecker & 8-Stunden-Einschlaf-Timer
+
+Zieh die Timer-Skala oder wähl eine Voreinstellung bis 8 Stunden mit der Option „Langes Ausblenden“ und sieh die genaue Endzeit auf dem Sperrbildschirm und in der Dynamic Island. Wach sanft auf mit Klangschale, Morgenvögel, Windspiel oder Morgenlicht, wählbarer Schlummerdauer und Vorab-Ausblenden noch laufender Klänge.
+
+### 💾 Gespeicherte Mixe mit Covern & Widgets
+
+Starte mit fertigen Mixen oder sichere deine eigenen (2 kostenlos, 8 für Early Adopter, bis zu 24 mit Pro) mit eigenen Covern oder einem Foto von dir. Hol jeden Mix mit einem Tipp zurück - oder direkt über ein Quick-Mix-Widget auf deinem Homescreen oder Sperrbildschirm.
 
 ### 🔊 Die ganze Nacht ruhig
 
-Kein Knacksen, kein hörbarer Übergang. Deine Klänge laufen so lange gleichmäßig weiter, wie du sie brauchst, und eine lange Nacht bleibt ein ruhiger, durchgehender Klang statt einer Spur, die immer wieder von vorn beginnt. Nachtwind hebt und senkt sich in Böen. Bei Ferner Regen landet jeder Tropfen woanders. Das Schnurren macht Pausen, wie eine Katze sie macht.
+Kein Knacksen, kein hörbarer Übergang. Deine Klänge laufen so lange gleichmäßig weiter, wie du sie brauchst, ob zum Einschlafen, für Fokus, zum Lernen oder leise unter einem Podcast oder Hörbuch über „Mit anderer Wiedergabe mischen“.
 
-### 🗣️ Einfach fragen
+### 🗣️ Siri & Kurzbefehle in 10 Sprachen
 
-„Spiele Regen in Dreamwave.“ „Gib mir mehr Zeit in Dreamwave.“ Siri und Kurzbefehle starten deinen Klang, ohne dass du das helle Display anschauen musst. Siri versteht dich jetzt in deiner Sprache, und alles, was Siri kann, gibt es auch als Kurzbefehl, sodass ein Klang Teil deiner Abendroutine werden kann.
+„Spiele Regen aufs Zelt in Dreamwave.“ „Gib mir mehr Zeit in Dreamwave.“ Siri versteht dich in allen 10 Sprachen der App, und jede Aktion funktioniert in Kurzbefehlen für deine Abendroutine.
 
-### ⏱️ Ein Timer, der ausblendet
+### 🌙 Nachtmodus & offline auf iPhone und iPad
 
-Voreinstellungen für die üblichen Nächte, oder zieh die Skala auf jede Dauer von 1 bis 120 Minuten. Die Mischung blendet aus, statt abrupt zu stoppen, damit der Timer dich beim Gehen nicht weckt. Während er läuft, steht er auf dem Sperrbildschirm und in der Dynamic Island - ein Blick genügt für die verbleibende Zeit.
-
-### 🌙 Nachtmodus
-
-Dimmt die gesamte Oberfläche für ein dunkles Schlafzimmer, sodass ein Blick auf den Timer nicht heißt, sich eine Taschenlampe ins Gesicht zu halten.
-
-### 📱 Zu Hause auf iPhone und iPad
-
-Eine App, für beide gebaut. Auf dem iPhone bleibt alles im Dunkeln einhändig erreichbar. Auf dem iPad öffnet sich die Klangbibliothek bildschirmfüllend, die ganze Bibliothek auf einen Blick.
-
-### 🎧 Läuft unter Podcasts weiter
-
-Schalte in den Einstellungen „Mit anderer Wiedergabe mischen“ ein, dann läuft deine Mischung leise unter einem Podcast oder Hörbuch, statt ihn zu stoppen. Standardmäßig aus.
+Der Nachtmodus dimmt die gesamte Oberfläche fast auf Schwarz, damit im dunklen Zimmer nichts blendet. Alles spielt direkt auf deinem Gerät, auf iPhone und iPad, ganz ohne Verbindung.
 
 ### 🔒 Kein Konto, kein Netz, keine Daten
 
-Keine Anmeldung, keine Analyse, kein Server, und die App fragt nie nach deinem Mikrofon. Ein Foto, das du als Cover eines Mixes wählst, bleibt auf deinem Gerät. Die App erhebt keine Daten, weil sie nirgendwohin damit könnte. Siehe die [Datenschutzerklärung](privacy_policy.md).
+Keine Anmeldung, keine Analyse, kein Server, und die App fragt nie nach deinem Mikrofon. Ein Foto, das du als Cover eines Mixes wählst, bleibt auf deinem Gerät. Siehe die [Datenschutzerklärung](privacy_policy.md).
 
 ---
 
@@ -80,8 +64,8 @@ Keine Anmeldung, keine Analyse, kein Server, und die App fragt nie nach deinem M
 
 | | | |
 |:--:|:--:|:--:|
-| <img src="docs/img/shot-01.png" width="240" alt="Schlaf ein, wie du willst. Bis zu drei Klänge zugleich."> | <img src="docs/img/shot-02.png" width="240" alt="Blendet aus, wenn du weg bist"> | <img src="docs/img/shot-03.png" width="240" alt="Alle Klänge dabei. Einmal kaufen. Kein Abo."> |
-| <img src="docs/img/shot-04.png" width="240" alt="Fertige Mixe. Eigene sichern."> | <img src="docs/img/shot-05.png" width="240" alt="Gebaut, um im Dunkeln zu verschwinden"> | <img src="docs/img/shot-06.png" width="240" alt="Der Raum reagiert auf deinen Mix"> |
+| <img src="docs/img/shot-01.png" width="240" alt="Schlaf ein, wie du willst. Misch dir deine ruhige Klangwelt."> | <img src="docs/img/shot-02.png" width="240" alt="Atme langsam. Auch mit geschlossenen Augen."> | <img src="docs/img/shot-03.png" width="240" alt="Ruhiger Fokus und sanfte Power Naps."> |
+| <img src="docs/img/shot-04.png" width="240" alt="Blendet die ganze Nacht lang sanft aus."> | <img src="docs/img/shot-05.png" width="240" alt="Wach sanft mit leisen Morgenklängen auf."> | <img src="docs/img/shot-06.png" width="240" alt="Beruhigende Klänge. Kein Konto. Keine Werbung."> |
 
 ---
 
@@ -100,17 +84,17 @@ Keine Anmeldung, keine Analyse, kein Server, und die App fragt nie nach deinem M
 
 ## ❓ Häufige Fragen
 
+**Was ist kostenlos und was steckt in Dreamwave Pro?**
+
+Dreamwave Radio startet kostenlos mit 10 ausgewählten Klängen, 2-Spuren-Mixer, 2 gespeicherten Mixen, einem Einschlaf-Timer bis 60 Minuten, Box-Atmung und einer 10-Minuten-Meditation. Optionales Dreamwave Pro (Monatsabo, Jahresabo mit 7 Tagen kostenlosem Test oder einmaliger Lifetime-Kauf) schaltet alle 34 Klänge, bis zu 6 Klangspuren, 24 gespeicherte Mixe, alle vier Atemübungen mit Haptik-Takt, Meditation und Power Nap im vollen Umfang, den Wecker, den 8-Stunden-Timer mit langem Ausblenden und Home-Screen-Widgets frei.
+
+**Ich habe Dreamwave Radio vor 2.1 gekauft - behalte ich alles?**
+
+Ja. Alles, was du vor 2.1 gekauft hast, bleibt für immer und ohne Zusatzkosten deins: alle 34 Klänge, der 3-Spuren-Mixer, bis zu 8 gespeicherte Mixe mit Covern, der 120-Minuten-Einschlaf-Timer und Siri-Kurzbefehle. Die neuen 2.1-Pro-Funktionen kannst du außerdem jederzeit in den Einstellungen freischalten.
+
 **Warum heißt die App auf meinem Homescreen Dreamwave?**
 
-Seit 2.0 steht unter dem Icon einfach Dreamwave. Die App selbst heißt weiterhin Dreamwave Radio, im App Store und in der App, und Siri versteht beide Namen.
-
-**Bleiben meine gesicherten Mixe nach dem Update erhalten?**
-
-Ja. Deine gesicherten Mixe bleiben genau so, wie sie sind. Die zwei neuen fertigen Mixe, Neonküste und Mitternachtsregen, kommen dazu, solange Platz ist, und du kannst jedem Mix ein eigenes Foto als Cover geben.
-
-**Kostet 2.0 etwas, wenn ich die App schon habe?**
-
-Nein. 2.0 ist ein kostenloses Update für alle, die Dreamwave Radio schon haben. Einmal kaufen, für immer behalten: Alle Klänge und alle künftigen Klänge sind enthalten.
+Unter dem Icon steht einfach Dreamwave, damit dein Homescreen aufgeräumt bleibt. Die App selbst heißt im App Store und in der App Dreamwave Radio, und Siri versteht beide Namen.
 
 **Braucht die App Zugriff auf meine Fotos?**
 
@@ -118,7 +102,7 @@ Nein. Wenn du ein Foto als Cover eines Mixes wählst, gibt die Fotoauswahl des S
 
 **Funktioniert die App offline?**
 
-Ja, vollständig. Jeder Klang spielt direkt auf deinem Gerät, im Flugmodus genauso wie im Zug oder im Hotel ohne WLAN.
+Ja, vollständig. Jeder Klang, jede Atemübung, jeder Meditations-Timer und jeder Weckklang spielt direkt auf deinem Gerät, im Flugmodus genauso wie im Zug oder im Hotel ohne WLAN.
 
 **Kann die App bei Tinnitus helfen?**
 
@@ -135,7 +119,7 @@ Viele Menschen nutzen sanftes Rauschen, damit ein Klingeln im Ohr weniger auffä
 
 ## 🌍 Sprachen
 
-Englisch, Deutsch, Spanisch, Französisch, Italienisch, Japanisch, Niederländisch, brasilianisches Portugiesisch und vereinfachtes Chinesisch. Auch die Klangnamen sind übersetzt.
+Englisch, Deutsch, Spanisch, Französisch, Italienisch, Japanisch, Niederländisch, brasilianisches Portugiesisch, vereinfachtes Chinesisch und traditionelles Chinesisch. Auch Klangnamen, Siri-Kurzbefehle und Widgets sind übersetzt.
 
 ---
 

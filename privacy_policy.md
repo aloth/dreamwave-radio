@@ -1,6 +1,6 @@
 # Privacy Policy for Dreamwave Radio
 
-**Effective Date:** November 16, 2026
+**Effective Date:** December 2, 2026
 
 Dreamwave Radio ("the App"), operated by Alexander Loth ("we," "us," or "our"), is designed so that there is nothing to collect. This Privacy Policy explains our practices regarding information when you use the App.
 
@@ -16,16 +16,15 @@ Dreamwave Radio does not collect, store, track, transmit, or share any personal 
 
 The App stores your preferences on your device only:
 
-- Which sounds you have pinned to your mix
-- The volume level set for each sound
-- Sleep timer and night mode settings
+- Which sounds you have pinned to your mix and the volume level set for each sound
+- Sleep timer, wake-up alarm, night mode, breathing, and meditation settings
 - Your saved mixes, and any photo you choose as the cover of a mix
 
 This information never leaves your device. We have no access to it.
 
 ### 2.2. Audio Playback
 
-All audio is produced on your device. No audio is streamed, downloaded, or requested from any server.
+All audio plays directly on your device. No audio is streamed, downloaded, or requested from any server.
 
 ### 2.3. Photos You Choose as Mix Covers
 
@@ -43,7 +42,7 @@ The App does not request or access HealthKit, sleep tracking, or any other healt
 
 The App does not require an internet connection to function and does not make network requests during normal use.
 
-The only exception is when you deliberately tap an external link in the About screen, such as the Privacy Policy, Terms of Use, or the support email address. Those links open in Safari or Mail, at which point Apple's apps and the destination website apply their own terms. We receive nothing from this.
+The only exceptions are App Store purchase verification through Apple's StoreKit framework and when you deliberately tap an external link in Settings or About, such as the Privacy Policy, Terms of Use, or the support email address. Those links open in Safari or Mail, at which point Apple's apps and the destination website apply their own terms. We receive nothing from this.
 
 ## 4. Sharing of Your Information
 
@@ -54,9 +53,9 @@ We do not share any data, because we do not have any.
 - **No Analytics or Advertising:** The App contains no analytics, attribution, tracking, or advertising frameworks.
 - **Legal Requirements:** Were we compelled by law to disclose user data, we would have none to disclose.
 
-## 5. Purchases
+## 5. Purchases and Subscriptions
 
-Any purchase is processed by Apple through the App Store. We never see your payment details. Apple's handling of that transaction is governed by [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
+Any in-app purchase or subscription (including Dreamwave Pro and verification of prior purchases) is processed by Apple through the App Store and StoreKit. We never see your payment details or Apple Account identity. Apple's handling of that transaction is governed by [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
 
 ## 6. Data Security
 

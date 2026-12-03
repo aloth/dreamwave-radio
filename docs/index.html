@@ -3,15 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dreamwave Radio - Sleep Sounds, White Noise &amp; Ambient Mixer for iPhone &amp; iPad</title>
-<meta name="description" content="Blend up to three of 34 ambient sounds into your own mix and drift off on a fading sleep timer. Five ready-made mixes with covers, Siri in nine languages, zero data collection.">
+<title>Dreamwave Radio - Sleep Sounds, White Noise, Breathing &amp; Meditation for iPhone &amp; iPad</title>
+<meta name="description" content="Free to start on iPhone and iPad. Layer ambient sleep sounds into your own mix, slow down with guided breathing, rest with meditation and power naps, and wake softly. 10 languages, zero data collection.">
 <meta property="og:site_name" content="Dreamwave Radio">
 <meta property="og:title" content="Dreamwave Radio - Mix your own night">
-<meta property="og:description" content="Layer rain over a fireplace. Put a fan under a night train. 34 sleep sounds, five ready-made mixes with covers, a fading timer and night mode for iPhone and iPad. Zero data collection.">
+<meta property="og:description" content="Layer rain over a fireplace, slow down with haptic breathing, rest with meditation and power naps, and wake to gentle chimes. Free to start on iPhone and iPad, zero data collection.">
 <meta property="og:image" content="https://dreamwave.alexloth.com/assets/social-preview.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Dreamwave Radio - sleep sounds, white noise and ambient mixer for iPhone and iPad">
+<meta property="og:image:alt" content="Dreamwave Radio - sleep sounds, guided breathing, meditation and ambient mixer for iPhone and iPad">
 <meta property="og:url" content="https://dreamwave.alexloth.com/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
@@ -19,9 +19,9 @@
 <meta name="twitter:site" content="@xlth">
 <meta name="twitter:creator" content="@xlth">
 <meta name="twitter:title" content="Dreamwave Radio - Mix your own night">
-<meta name="twitter:description" content="Layer rain over a fireplace. Put a fan under a night train. 34 sleep sounds, five ready-made mixes with covers, a fading timer and night mode for iPhone and iPad.">
+<meta name="twitter:description" content="Layer rain over a fireplace, slow down with haptic breathing, rest with meditation and power naps, and wake to gentle chimes. Free to start on iPhone and iPad.">
 <meta name="twitter:image" content="https://dreamwave.alexloth.com/assets/social-preview.jpg">
-<meta name="twitter:image:alt" content="Dreamwave Radio - sleep sounds, white noise and ambient mixer for iPhone and iPad">
+<meta name="twitter:image:alt" content="Dreamwave Radio - sleep sounds, guided breathing, meditation and ambient mixer for iPhone and iPad">
 <meta name="apple-itunes-app" content="app-id=6790789119">
 <meta name="theme-color" content="#0a0810">
 <link rel="canonical" href="https://dreamwave.alexloth.com/">
@@ -34,7 +34,7 @@
 :root{
   --ember:#ff9540;--ember-deep:#d6691c;--cream:#ffdea8;
   --night:#0a0810;--night-2:#1a1430;--plum:#2a1f4a;
-  --text:#f4f1f8;--muted:rgba(244,241,248,0.6);
+  --text:#f4f1f8;--muted:rgba(244,241,248,0.64);
 }
 html{scroll-behavior:smooth}
 body{font-family:'Inter',system-ui,-apple-system,sans-serif;background:var(--night);color:var(--text);overflow-x:hidden;-webkit-font-smoothing:antialiased;line-height:1.6}
@@ -50,8 +50,8 @@ a{color:inherit}
 .hero-badge{display:inline-flex;align-items:center;gap:7px;background:rgba(255,255,255,0.07);backdrop-filter:blur(10px);border-radius:20px;padding:6px 15px;font-size:12.5px;font-weight:600;color:rgba(244,241,248,0.82);margin-bottom:14px;border:1px solid rgba(255,255,255,0.12)}
 .hero h1{font-size:clamp(2rem,5.4vw,3.3rem);font-weight:800;line-height:1.08;margin-bottom:14px;letter-spacing:-0.03em}
 .hero h1 span{background:linear-gradient(135deg,var(--cream),var(--ember));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.hero p{font-size:clamp(0.98rem,2.2vw,1.15rem);color:rgba(244,241,248,0.74);max-width:580px;line-height:1.6;margin:0 auto 14px}
-.hero-tagline{font-size:0.9rem!important;color:rgba(255,222,168,0.9)!important;font-weight:600!important;max-width:680px!important;text-wrap:balance;margin-bottom:22px!important}
+.hero p{font-size:clamp(0.98rem,2.2vw,1.15rem);color:rgba(244,241,248,0.74);max-width:600px;line-height:1.6;margin:0 auto 14px}
+.hero-tagline{font-size:0.9rem!important;color:rgba(255,222,168,0.9)!important;font-weight:600!important;max-width:720px!important;text-wrap:balance;margin-bottom:22px!important}
 .hero-cta{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
 .appstore{display:inline-flex;align-items:center;transition:transform .2s}
 .appstore:hover{transform:scale(1.04)}
@@ -66,7 +66,7 @@ a{color:inherit}
 /* Sections */
 section{padding:88px 24px}
 h2{text-align:center;font-size:clamp(1.5rem,4vw,2.3rem);font-weight:800;margin-bottom:14px;letter-spacing:-0.02em}
-.subtitle{text-align:center;color:var(--muted);font-size:1.05rem;margin:0 auto 54px;max-width:520px}
+.subtitle{text-align:center;color:var(--muted);font-size:1.05rem;margin:0 auto 54px;max-width:560px}
 
 /* Mix demo */
 .mix{background:linear-gradient(180deg,#05040a,#0f0b1c)}
@@ -78,7 +78,7 @@ h2{text-align:center;font-size:clamp(1.5rem,4vw,2.3rem);font-weight:800;margin-b
 .mix-fill{height:100%;background:linear-gradient(90deg,var(--ember-deep),var(--ember));border-radius:3px}
 .mix-caption{text-align:center;color:var(--muted);font-size:0.93rem;margin-top:26px;font-style:italic}
 
-/* Features */
+/* Shots & Features */
 .shots{background:#0a0812}
 .shot-rail{display:flex;gap:18px;overflow-x:auto;padding:4px 0 20px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
 .shot-rail::-webkit-scrollbar{height:6px}
@@ -87,12 +87,25 @@ h2{text-align:center;font-size:clamp(1.5rem,4vw,2.3rem);font-weight:800;margin-b
 .shot-hint{text-align:center;color:var(--muted);font-size:0.85rem;margin-top:6px}
 @media(min-width:900px){.shot-rail{justify-content:center;flex-wrap:nowrap}.shot-hint{display:none}}
 .features{background:linear-gradient(180deg,#0a0812,#0d0a18)}
-.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(272px,1fr));gap:22px;max-width:960px;margin:0 auto}
-.feature-card{background:rgba(255,255,255,0.035);border:1px solid rgba(255,255,255,0.075);border-radius:17px;padding:32px 26px;text-align:center;transition:transform .2s,border-color .2s}
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(272px,1fr));gap:22px;max-width:980px;margin:0 auto}
+.feature-card{background:rgba(255,255,255,0.035);border:1px solid rgba(255,255,255,0.075);border-radius:17px;padding:30px 24px;text-align:center;transition:transform .2s,border-color .2s}
 .feature-card:hover{transform:translateY(-4px);border-color:rgba(255,149,64,0.3)}
-.feature-icon{font-size:38px;margin-bottom:15px}
+.feature-icon{font-size:36px;margin-bottom:14px}
 .feature-card h3{font-size:1.08rem;font-weight:700;margin-bottom:9px}
 .feature-card p{color:var(--muted);font-size:0.94rem;line-height:1.58}
+
+/* Tiers */
+.tiers{background:linear-gradient(180deg,#0f0b1c,#0a0812)}
+.tier-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:22px;max-width:760px;margin:0 auto}
+.tier-card{background:rgba(255,255,255,0.035);border:1px solid rgba(255,255,255,0.09);border-radius:18px;padding:28px 26px}
+.tier-card.pro{border-color:rgba(255,149,64,0.34);background:rgba(255,149,64,0.055)}
+.tier-card h3{font-size:1.15rem;font-weight:700;margin-bottom:6px;color:#fff}
+.tier-sub{color:var(--cream);font-size:0.88rem;font-weight:600;margin-bottom:16px}
+.tier-card ul{list-style:none;color:var(--muted);font-size:0.94rem}
+.tier-card li{margin-bottom:9px;padding-left:20px;position:relative}
+.tier-card li::before{content:'✓';position:absolute;left:0;color:var(--ember);font-weight:700}
+.tier-note{text-align:center;color:var(--muted);font-size:0.93rem;max-width:620px;margin:26px auto 0}
+.tier-note strong{color:var(--cream)}
 
 /* Library */
 .library{background:linear-gradient(180deg,#0f0b1c,#05040a)}
@@ -100,15 +113,6 @@ h2{text-align:center;font-size:clamp(1.5rem,4vw,2.3rem);font-weight:800;margin-b
 .cat-label{font-size:0.76rem;font-weight:700;letter-spacing:1.3px;text-transform:uppercase;color:var(--ember);margin-bottom:12px;text-align:center}
 .chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
 .chip{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:22px;padding:9px 18px;font-size:0.91rem;font-weight:500}
-.chip.new-chip{border-color:rgba(255,149,64,0.32);background:rgba(255,149,64,0.09)}
-.legend{text-align:center;color:var(--muted);font-size:0.88rem;margin-top:34px}
-.legend .dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:rgba(255,149,64,0.5);border:1px solid rgba(255,149,64,0.6);vertical-align:middle;margin-right:5px}
-
-/* New in 2.0 */
-.new{background:linear-gradient(180deg,#0f0b1c,#0a0812)}
-.new-list{max-width:620px;margin:0 auto;list-style:none}
-.new-list li{background:rgba(255,149,64,0.06);border:1px solid rgba(255,149,64,0.18);border-radius:15px;padding:16px 20px;margin-bottom:12px;color:var(--muted);font-size:0.97rem}
-.new-list li strong{color:var(--text);font-weight:600}
 
 /* FAQ */
 .faq{background:linear-gradient(180deg,#0a0812,#0f0b1c)}
@@ -119,7 +123,7 @@ h2{text-align:center;font-size:clamp(1.5rem,4vw,2.3rem);font-weight:800;margin-b
 
 /* Privacy */
 .privacy{background:#0a0812;text-align:center}
-.privacy-list{max-width:520px;margin:0 auto;text-align:left}
+.privacy-list{max-width:540px;margin:0 auto;text-align:left}
 .privacy-item{display:flex;gap:14px;align-items:flex-start;margin-bottom:17px;font-size:1rem;color:var(--muted)}
 .privacy-item strong{color:var(--text);font-weight:600}
 .check{color:#4ade80;font-weight:700;flex-shrink:0}
@@ -127,12 +131,12 @@ h2{text-align:center;font-size:clamp(1.5rem,4vw,2.3rem);font-weight:800;margin-b
 /* CTA + footer */
 .cta{background:linear-gradient(165deg,#1a1430,#05040a);text-align:center}
 .cta p{color:var(--muted);margin-bottom:10px}
-.platforms{font-size:0.9rem!important;color:rgba(244,241,248,0.42)!important;margin-bottom:30px!important}
+.platforms{font-size:0.9rem!important;color:rgba(244,241,248,0.48)!important;margin-bottom:30px!important}
 .gh-link{display:inline-flex;align-items:center;gap:9px;background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.14);border-radius:11px;padding:13px 25px;font-weight:600;text-decoration:none;font-size:0.97rem;transition:background .2s}
 .gh-link:hover{background:rgba(255,255,255,0.12)}
 .gh-link svg{width:19px;height:19px;fill:currentColor}
-footer{background:#05040a;text-align:center;padding:44px 24px;color:rgba(244,241,248,0.4);font-size:0.9rem;border-top:1px solid rgba(255,255,255,0.06)}
-footer a{color:rgba(255,222,168,0.75);text-decoration:none}
+footer{background:#05040a;text-align:center;padding:44px 24px;color:rgba(244,241,248,0.45);font-size:0.9rem;border-top:1px solid rgba(255,255,255,0.06)}
+footer a{color:rgba(255,222,168,0.78);text-decoration:none}
 footer a:hover{text-decoration:underline}
 footer p{margin-bottom:9px}
 .moon{font-size:1.6rem;margin-bottom:14px}
@@ -144,9 +148,9 @@ footer p{margin-bottom:9px}
   "name": "Dreamwave Radio",
   "operatingSystem": "iOS 17.0",
   "applicationCategory": "HealthApplication",
-  "description": "Blend up to three of 34 ambient sounds into your own mix and drift off on a fading sleep timer. Five ready-made mixes, a cover for every mix, and Siri in nine languages. No account, no tracking, nothing leaves your device.",
-  "softwareVersion": "2.0",
-  "datePublished": "2026-11-16",
+  "description": "Free to start on iPhone and iPad. Layer ambient sleep sounds into your own mix, slow down with guided breathing and haptic pacing, rest with meditation and power naps, and wake softly. 34 sounds, 10 languages, zero data collection.",
+  "softwareVersion": "2.1.1",
+  "datePublished": "2026-12-02",
   "image": "https://dreamwave.alexloth.com/assets/social-preview.jpg",
   "url": "https://dreamwave.alexloth.com/",
   "downloadUrl": "https://apps.apple.com/app/id6790789119",
@@ -160,26 +164,26 @@ footer p{margin-bottom:9px}
   "mainEntity": [
     {
       "@type": "Question",
+      "name": "What is free and what is included in Dreamwave Pro?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dreamwave Radio is free to start with 10 curated sounds, 2-layer mixing, 2 saved mixes, a sleep timer up to 60 minutes, Box Breathing, and a 10-minute Meditation session. Optional Dreamwave Pro (Monthly, Annual with a 7-day free trial, or one-time Lifetime) unlocks all 34 sounds, up to 6 layers, 24 saved mixes, all four Breathe protocols with haptic pacing, full Meditate and Power Nap, Wake-up Alarm, an 8-hour Extended Fade timer, and Home Screen widgets."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "I bought Dreamwave Radio before 2.1 - do I keep everything?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Everything you purchased before 2.1 stays yours forever at no extra cost: all 34 sounds, the 3-layer mixer, up to 8 saved mixes with covers, the 120-minute sleep timer, and Siri Shortcuts. You can also unlock the new 2.1 Pro features anytime from Settings."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Why is the app called Dreamwave on my home screen?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Since 2.0 the label under the icon is simply Dreamwave. The app itself is still Dreamwave Radio, in the App Store and inside the app, and Siri understands both names."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do my saved mixes stay after the update?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Your saved mixes stay exactly as they are. The two new ready-made mixes, Neon Coast and Midnight Rain, are added as long as there is room, and you can give each mix a photo of your own as its cover."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Does 2.0 cost anything if I already own the app?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. 2.0 is a free update for everyone who already has Dreamwave Radio. Buy once, keep forever: all sounds and all future sounds are included."
+        "text": "The label under the icon is simply Dreamwave so it stays clean on your Home Screen. The app itself is Dreamwave Radio in the App Store and inside the app, and Siri understands both names."
       }
     },
     {
@@ -195,7 +199,7 @@ footer p{margin-bottom:9px}
       "name": "Does it work offline?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, completely. Every sound plays right on your device, so it works in airplane mode, on a train or in a hotel without Wi-Fi."
+        "text": "Yes, completely. Every sound, breathing session, meditation timer, and wake-up chime plays right on your device, so it works in airplane mode, on a train, or in a hotel without Wi-Fi."
       }
     },
     {
@@ -203,7 +207,7 @@ footer p{margin-bottom:9px}
       "name": "Can it help with tinnitus?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Many people use soft noise to make ringing in the ears less noticeable, and Dreamwave Radio has seven noise colors, so you can find the one that feels right to you. It is not a medical device and does not treat tinnitus. If your ears ring often or the ringing is new, please see a doctor."
+        "text": "Many people use soft noise to make ringing in the ears less noticeable, and Dreamwave Radio offers seven noise colors so you can find the one that feels right to you. It is not a medical device and does not treat tinnitus. If your ears ring often or the ringing is new, please see a doctor."
       }
     }
   ]
@@ -217,23 +221,23 @@ footer p{margin-bottom:9px}
     <img src="assets/app-icon.png" alt="Dreamwave Radio app icon" class="app-icon" width="56" height="56">
     <span class="brand-name">Dreamwave Radio</span>
   </div>
-  <div class="hero-badge">🌙 Sleep sounds for iPhone &amp; iPad</div>
+  <div class="hero-badge">🌙 Sleep, Breathe &amp; Meditate for iPhone &amp; iPad</div>
   <h1>Mix your <span>own night.</span></h1>
-  <p>Most sleep apps hand you a playlist. Dreamwave Radio hands you a mixing desk. Layer rain over a fireplace, put a fan under a night train, and set each level until it sounds like the room you actually want to fall asleep in.</p>
-  <p class="hero-tagline">34 sounds &middot; Five ready-made mixes &middot; Ask Siri &middot; Fading sleep timer &middot; Zero data&nbsp;collection</p>
+  <p>Fall asleep to soft rain on a tent, slow down with eyes-closed breathing, rest with a quiet meditation or power nap, and wake to gentle dawn chimes. Everything stays privately on your device.</p>
+  <p class="hero-tagline">34 ambient sounds &middot; Guided Breathe &middot; Meditate &amp; Power Nap &middot; Wake-up Alarm &middot; 10&nbsp;languages</p>
   <div class="hero-cta">
     <a class="appstore" href="https://apps.apple.com/app/id6790789119" aria-label="Download Dreamwave Radio on the App Store">
       <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" width="150" height="50">
     </a>
     <a class="btn-ghost" href="#sounds">Explore Sounds</a>
   </div>
-  <p class="price-line">No account, no ads, no tracking. <span>Everything plays privately on your device.</span></p>
-  <img src="assets/hero-devices.png" alt="Dreamwave Radio on iPhone: saved mixes with covers, three-sound mixer with Rain on Tent, and fading sleep timer" class="hero-devices" width="1160" height="858" loading="eager">
+  <p class="price-line">Free to start, optional Dreamwave Pro. <span>No account, no ads, no tracking.</span></p>
+  <img src="assets/hero-devices.png" alt="Dreamwave Radio on iPhone: ambient sound mixer, guided breathing orb, and meditation timer" class="hero-devices" width="1160" height="858" loading="eager">
 </section>
 
 <section class="mix">
-  <h2>Three sounds, one room</h2>
-  <p class="subtitle">Pin up to three stations and set each level independently. The combination is the point.</p>
+  <h2>Your mix, your evening</h2>
+  <p class="subtitle">Layer rain over a fireplace, add a quiet night train, and balance each sound independently until it feels like the room you want to fall asleep in.</p>
   <div class="mix-container">
     <div class="mix-row">
       <span class="mix-emoji">🔥</span>
@@ -251,96 +255,111 @@ footer p{margin-bottom:9px}
       <div class="mix-bar"><div class="mix-fill" style="width:28%"></div></div>
     </div>
     <p class="mix-caption">Rain on a tent, a fire in the corner, a train somewhere far off.</p>
-    <p class="mix-caption">Like it? Tap the bookmark next to Play, give the mix its own cover, and it comes back with one tap, levels included. Or start from five ready-made mixes: Rainy Night, Focus, Gentle Sleep, Neon Coast and Midnight Rain.</p>
+    <p class="mix-caption">Save your favorite mixes with custom covers and bring them back with one tap - or right from a Quick Mix widget on your Home Screen or Lock Screen.</p>
   </div>
-</section>
-
-<section class="new">
-  <h2>New in 2.0</h2>
-  <p class="subtitle">A calmer look with covers for every mix, new Dreamscapes sounds and a fresh icon.</p>
-  <ul class="new-list">
-    <li><strong>🖼️ A new look.</strong> Every mix now has its own cover. The mix that is playing sits at the top of the screen, your mixes open as a grid of covers, and the cover glows softly behind your sounds.</li>
-    <li><strong>🌌 Dreamscapes.</strong> Three new sounds for the evening and for focus: Neon Horizon, Midnight Drone and Tube Hum. Plus two new ready-made mixes, Neon Coast and Midnight Rain.</li>
-    <li><strong>🗣️ Siri in your language.</strong> Siri now understands you in all nine languages of the app. Try "Play Rain on Tent in Dreamwave" or "Give me more time in Dreamwave".</li>
-    <li><strong>🌅 A new icon.</strong> On your home screen the app is now simply called Dreamwave.</li>
-    <li><strong>💾 Your mixes stay yours.</strong> Your saved mixes stay as they are, and you can give each one a photo of your own as its cover. The new mixes are added as long as there is room.</li>
-  </ul>
 </section>
 
 <section class="shots">
   <h2>A look at it</h2>
-  <p class="subtitle">Dark by default, because you are looking at this in a dark room.</p>
+  <p class="subtitle">Warm night surfaces built for dark bedrooms, so nothing glares in the dark.</p>
   <div class="shot-rail">
-    <img src="img/shot-01.png" alt="Fall asleep your way. Up to three sounds at once." loading="lazy">
-    <img src="img/shot-02.png" alt="Fades out after you drift off" loading="lazy">
-    <img src="img/shot-03.png" alt="Every sound included. Pay once. No subscription." loading="lazy">
-    <img src="img/shot-04.png" alt="Ready-made mixes. Save your own." loading="lazy">
-    <img src="img/shot-05.png" alt="Built to disappear in the dark" loading="lazy">
-    <img src="img/shot-06.png" alt="The room reacts to what you play" loading="lazy">
+    <img src="img/shot-01.png" alt="Fall asleep your way. Layer your own calm mix." loading="lazy">
+    <img src="img/shot-02.png" alt="Breathe slowly. Even with eyes closed." loading="lazy">
+    <img src="img/shot-03.png" alt="Quiet focus and gentle Power Naps." loading="lazy">
+    <img src="img/shot-04.png" alt="Fades out softly all night long." loading="lazy">
+    <img src="img/shot-05.png" alt="Wake softly with gentle dawn chimes." loading="lazy">
+    <img src="img/shot-06.png" alt="Soothing sounds. No account. No ads." loading="lazy">
   </div>
   <p class="shot-hint">Scroll sideways &rarr;</p>
 </section>
 
 <section class="features">
-  <h2>Built for actually falling asleep</h2>
-  <p class="subtitle">Not a meditation course. Not a subscription funnel. A sound mixer and a timer.</p>
+  <h2>From evening calm to morning light</h2>
+  <p class="subtitle">One quiet space for sleep sounds, guided breathing, meditation, power naps, and a gentle wake-up.</p>
   <div class="feature-grid">
     <div class="feature-card">
       <div class="feature-icon">🎚️</div>
-      <h3>Layer three at once</h3>
-      <p>Pin up to three stations and balance them independently until the mix is yours.</p>
+      <h3>Multi-layer sound mixer</h3>
+      <p>Combine sounds independently - 2 layers free, 3 for early buyers, and up to 6 simultaneous layers with Dreamwave Pro.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🫧</div>
+      <h3>Guided Breathe</h3>
+      <p>Box Breathing, 4-7-8 Sleep, Coherent, and Calm Sigh with a calm visual orb and gentle haptic pacing so you can keep your eyes closed.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🪷</div>
+      <h3>Meditate &amp; Power Nap</h3>
+      <p>A quiet timer with soft singing bowls and optional interval chimes, plus 15, 20, or 30-minute Power Naps that fade sleep sounds away before the wake chime.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">⏱️</div>
+      <h3>Sleep Timer up to 8 hours</h3>
+      <p>Drag the scale or pick a preset, add Extended Fade for a slow drift out, and glance at the exact stop time on the Lock Screen and Dynamic Island.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🌅</div>
+      <h3>Gentle Wake-up Alarm</h3>
+      <p>Wake to Tibet Bell, Morning Birds, Chimes, or First Light with configurable snooze and optional pre-alarm fade-out for sounds still playing.</p>
     </div>
     <div class="feature-card">
       <div class="feature-icon">💾</div>
-      <h3>Mixes, one tap away</h3>
-      <p>Five ready-made mixes to start, and your own saved with one tap. Every mix has a cover, or a photo of your own, and one tap brings it back, levels included.</p>
-    </div>
-    <div class="feature-card">
-      <div class="feature-icon">📚</div>
-      <h3>Focus and study</h3>
-      <p>Brown noise under rain on a window covers chatter in an open office, a café or a shared apartment, so you can focus, study or read.</p>
+      <h3>Saved mixes &amp; widgets</h3>
+      <p>Start with ready-made mixes or keep up to 24 of your own with custom photo covers, and start them from your Home Screen or Lock Screen widget.</p>
     </div>
     <div class="feature-card">
       <div class="feature-icon">🔊</div>
       <h3>Quiet all night</h3>
-      <p>No clicks, no audible seam. Your sounds keep playing evenly for as long as you need them, so nothing jolts you awake at 3am.</p>
-    </div>
-    <div class="feature-card">
-      <div class="feature-icon">⏱️</div>
-      <h3>A timer that fades</h3>
-      <p>Presets for the usual nights, or drag the scale to any duration from 1 to 120 minutes. The mix fades out instead of stopping dead, so the timer never wakes you on its way out. The time left shows on the Lock Screen and in the Dynamic Island.</p>
-    </div>
-    <div class="feature-card">
-      <div class="feature-icon">🌙</div>
-      <h3>Night mode</h3>
-      <p>Dims the whole interface, so checking the timer in a dark bedroom is not like taking a flashlight to the face.</p>
+      <p>No clicks, no audible seam. Your sounds keep playing evenly in the background for as long as you need them, even alongside podcasts when enabled.</p>
     </div>
     <div class="feature-card">
       <div class="feature-icon">🗣️</div>
-      <h3>Just ask</h3>
-      <p>"Play Rain on Tent in Dreamwave." "Give me more time in Dreamwave." Siri and Shortcuts start your sound and stretch the timer without you having to look at a bright screen.</p>
+      <h3>Siri &amp; Shortcuts</h3>
+      <p>"Play Rain on Tent in Dreamwave." "Give me more time in Dreamwave." Siri understands all 10 app languages, and every action works in Shortcuts.</p>
     </div>
     <div class="feature-card">
-      <div class="feature-icon">🔒</div>
-      <h3>Nothing leaves</h3>
-      <p>No account, no analytics, no server. The app cannot collect data because it has nowhere to send it.</p>
-    </div>
-    <div class="feature-card">
-      <div class="feature-icon">🎧</div>
-      <h3>Plays along with podcasts</h3>
-      <p>Turn on "Play Along With Other Audio" and your mix plays quietly under a podcast or an audiobook instead of stopping it. Off by default.</p>
-    </div>
-    <div class="feature-card">
-      <div class="feature-icon">✈️</div>
-      <h3>Works offline</h3>
-      <p>Every sound plays right on your device. No streaming, no buffering, no connection needed, on a plane or in a hotel without Wi-Fi.</p>
+      <div class="feature-icon">🌙</div>
+      <h3>Night mode &amp; offline</h3>
+      <p>Dims the entire interface to near black and plays completely on your device - in airplane mode, on a train, or in a hotel without Wi-Fi.</p>
     </div>
   </div>
 </section>
 
+<section class="tiers" id="pro">
+  <h2>Free to start, optional Pro</h2>
+  <p class="subtitle">Try Dreamwave Radio for free as long as you like. Upgrade only if you want the full studio.</p>
+  <div class="tier-grid">
+    <div class="tier-card">
+      <h3>Free</h3>
+      <p class="tier-sub">Ready tonight, no account needed</p>
+      <ul>
+        <li>10 curated sleep and ambient sounds</li>
+        <li>2-layer sound mixing &amp; 2 saved mixes</li>
+        <li>Sleep Timer up to 60 minutes</li>
+        <li>Box Breathing session</li>
+        <li>10-minute Meditation session</li>
+        <li>Night mode, Siri &amp; Shortcuts, offline playback</li>
+      </ul>
+    </div>
+    <div class="tier-card pro">
+      <h3>Dreamwave Pro</h3>
+      <p class="tier-sub">Monthly, Annual (7-day free trial), or Lifetime</p>
+      <ul>
+        <li>All 34 sounds across 6 categories</li>
+        <li>Up to 6 simultaneous sound layers &amp; 24 saved mixes</li>
+        <li>All 4 Breathe protocols with haptic pacing</li>
+        <li>Full Meditate durations, interval chimes &amp; Power Nap</li>
+        <li>Wake-up Alarm &amp; 8-hour Sleep Timer with Extended Fade</li>
+        <li>Home Screen &amp; Lock Screen Quick Mix widgets</li>
+      </ul>
+    </div>
+  </div>
+  <p class="tier-note"><strong>Purchased Dreamwave Radio before 2.1?</strong> Everything you bought (all 34 sounds, 3-layer mixer, 8 saved mixes, covers, and 120-minute timer) stays yours forever at no extra cost.</p>
+</section>
+
 <section class="library" id="sounds">
   <h2>Thirty-four sounds</h2>
-  <p class="subtitle">Six categories, from pure noise to a train passing in the dark.</p>
+  <p class="subtitle">Six categories, from pure noise colors to a train passing in the dark.</p>
   <div class="cat">
     <div class="cat-label">Noise</div>
     <div class="chips">
@@ -374,10 +393,9 @@ footer p{margin-bottom:9px}
   <div class="cat">
     <div class="cat-label">Dreamscapes</div>
     <div class="chips">
-      <span class="chip new-chip">Neon Horizon</span><span class="chip new-chip">Midnight Drone</span><span class="chip new-chip">Tube Hum</span>
+      <span class="chip">Neon Horizon</span><span class="chip">Midnight Drone</span><span class="chip">Tube Hum</span>
     </div>
   </div>
-  <p class="legend"><span class="dot"></span> New in 2.0</p>
 </section>
 
 <section class="privacy">
@@ -395,24 +413,24 @@ footer p{margin-bottom:9px}
   <p style="margin-top:34px"><a href="privacy.html" style="color:var(--cream)">Read the full Privacy Policy &rarr;</a></p>
 </section>
 
-<section class="faq">
+<section class="faq" id="faq">
   <h2>Questions</h2>
   <p class="subtitle">The short answers.</p>
   <div class="faq-list">
-    <div class="faq-item"><h3>Why is the app called Dreamwave on my home screen?</h3><p>Since 2.0 the label under the icon is simply Dreamwave. The app itself is still Dreamwave Radio, in the App Store and inside the app, and Siri understands both names.</p></div>
-    <div class="faq-item"><h3>Do my saved mixes stay after the update?</h3><p>Yes. Your saved mixes stay exactly as they are. The two new ready-made mixes, Neon Coast and Midnight Rain, are added as long as there is room, and you can give each mix a photo of your own as its cover.</p></div>
-    <div class="faq-item"><h3>Does 2.0 cost anything if I already own the app?</h3><p>No. 2.0 is a free update for everyone who already has Dreamwave Radio. Buy once, keep forever: all sounds and all future sounds are included.</p></div>
+    <div class="faq-item"><h3>What is free and what is included in Dreamwave Pro?</h3><p>Start free with 10 curated sounds, 2-layer mixing, 2 saved mixes, a sleep timer up to 60 minutes, Box Breathing, and a 10-minute Meditation session. Optional Dreamwave Pro (Monthly, Annual with a 7-day free trial, or one-time Lifetime) unlocks all 34 sounds, up to 6 layers, 24 saved mixes, all four Breathe protocols with haptic pacing, full Meditate and Power Nap, Wake-up Alarm, an 8-hour Extended Fade timer, and Home Screen widgets.</p></div>
+    <div class="faq-item"><h3>I bought Dreamwave Radio before 2.1 - do I keep everything?</h3><p>Yes. Everything you paid for before 2.1 stays yours forever at no extra cost: all 34 sounds, the 3-layer mixer, up to 8 saved mixes with covers, the 120-minute sleep timer, and Siri Shortcuts. If you ever want the new 2.1 Pro features too, you can unlock them anytime in Settings.</p></div>
+    <div class="faq-item"><h3>Why is the app called Dreamwave on my home screen?</h3><p>The label under the icon is simply Dreamwave so it stays clean on your Home Screen. The app itself is Dreamwave Radio in the App Store and inside the app, and Siri understands both names.</p></div>
     <div class="faq-item"><h3>Does the app need access to my photos?</h3><p>No. When you choose a photo as a mix cover, the system photo picker hands the app only that one photo, never your library. It stays on your device and is never uploaded.</p></div>
-    <div class="faq-item"><h3>Does it work offline?</h3><p>Yes, completely. Every sound plays right on your device, so it works in airplane mode, on a train or in a hotel without Wi-Fi.</p></div>
-    <div class="faq-item"><h3>Can it help with tinnitus?</h3><p>Many people use soft noise to make ringing in the ears less noticeable, and Dreamwave Radio has seven noise colors, so you can find the one that feels right to you. It is not a medical device and does not treat tinnitus. If your ears ring often or the ringing is new, please see a doctor.</p></div>
+    <div class="faq-item"><h3>Does it work offline?</h3><p>Yes, completely. Every sound, breathing session, meditation timer, and wake-up chime plays right on your device, so it works in airplane mode, on a train, or in a hotel without Wi-Fi.</p></div>
+    <div class="faq-item"><h3>Can it help with tinnitus?</h3><p>Many people use soft noise to make ringing in the ears less noticeable, and Dreamwave Radio has seven noise colors so you can find the one that feels right to you. It is not a medical device and does not treat tinnitus. If your ears ring often or the ringing is new, please see a doctor.</p></div>
   </div>
 </section>
 
 <section class="cta">
   <div class="moon">🌙</div>
   <h2>For quieter nights</h2>
-  <p>No account, no ads, no tracking. Everything stays on your device.</p>
-  <p class="platforms">34 ambient sounds &middot; Requires iOS 17 or later &middot; iPhone and iPad &middot; Nine languages</p>
+  <p>Free to start. No account, no ads, no tracking. Everything stays on your device.</p>
+  <p class="platforms">34 ambient sounds &middot; Breathe &amp; Meditate &middot; Requires iOS 17 or later &middot; iPhone and iPad &middot; 10 languages</p>
   <a class="appstore" href="https://apps.apple.com/app/id6790789119" aria-label="Download Dreamwave Radio on the App Store" style="margin-bottom:26px">
     <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" width="168" height="56">
   </a>

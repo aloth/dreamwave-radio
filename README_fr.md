@@ -1,78 +1,62 @@
-🇺🇸 [English](README.md) | 🇩🇪 [Deutsch](README_de.md) | 🇪🇸 [Español](README_es.md) | 🇫🇷 **Français** | 🇮🇹 [Italiano](README_it.md) | 🇯🇵 [日本語](README_ja.md) | 🇳🇱 [Nederlands](README_nl.md) | 🇧🇷 [Português](README_pt-BR.md) | 🇨🇳 [中文](README_zh-Hans.md)
+🇺🇸 [English](README.md) | 🇩🇪 [Deutsch](README_de.md) | 🇪🇸 [Español](README_es.md) | 🇫🇷 **Français** | 🇮🇹 [Italiano](README_it.md) | 🇯🇵 [日本語](README_ja.md) | 🇳🇱 [Nederlands](README_nl.md) | 🇧🇷 [Português](README_pt-BR.md) | 🇨🇳 [简体中文](README_zh-Hans.md) | 🇹🇼 [繁體中文](README_zh-Hant.md)
 
-# <img src="docs/assets/app-icon.png" alt="" width="34" align="absmiddle"> Dreamwave Radio - Sons pour dormir, bruit blanc et mixeur d'ambiance pour iPhone et iPad
+# <img src="docs/assets/app-icon.png" alt="" width="34" align="absmiddle"> Dreamwave Radio - Sons pour dormir, bruit blanc, respiration et méditation pour iPhone et iPad
 
 [![Plateforme](https://img.shields.io/badge/Plateforme-iOS_17+-lightgrey?logo=apple)](https://www.apple.com/fr/ios/)
 [![Swift](https://img.shields.io/badge/Swift-5.0-orange?logo=swift&logoColor=white)](https://swift.org)
 [![Confidentialité](https://img.shields.io/badge/Données_collectées-Aucune-brightgreen)](privacy_policy.md)
 
 <p align="center">
-  <img src="docs/assets/hero-devices.png" alt="Dreamwave Radio on iPhone: saved mixes with covers, three-sound mixer, and fading sleep timer" width="760">
+  <img src="docs/assets/hero-devices.png" alt="Dreamwave Radio sur iPhone : mixeur de sons d'ambiance, sphère de respiration guidée et minuteur de méditation" width="760">
 </p>
 
-**[dreamwave.alexloth.com](https://dreamwave.alexloth.com/)** · **[Privacy Policy](https://dreamwave.alexloth.com/privacy.html)**
+**[dreamwave.alexloth.com](https://dreamwave.alexloth.com/)** · **[Politique de confidentialité](https://dreamwave.alexloth.com/privacy.html)**
 
-**Mélangez des sons d'ambiance à votre façon et endormez-vous sur une minuterie. Aucun compte, aucun suivi, rien ne quitte votre appareil.**
+**Superposez des sons d'ambiance pour composer votre propre mix, ralentissez avec la respiration guidée, reposez-vous avec la méditation et les siestes, et réveillez-vous en douceur. Aucun compte, aucun suivi, rien ne quitte votre appareil.**
 
 [![Télécharger dans l'App Store](https://img.shields.io/badge/Télécharger_dans_l-App_Store-0d96f6?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/id6790789119)
 
-**Un seul achat, à vous pour toujours.** Pas d'abonnement, pas de publicité, pas d'achats intégrés.
-
-La plupart des applis de sommeil vous donnent une liste figée et une facture mensuelle. Dreamwave Radio vous donne une table de mixage. Posez la pluie sur un feu de cheminée, glissez un ventilateur sous un train de nuit et réglez chaque niveau séparément jusqu'à obtenir la pièce dans laquelle vous voulez vraiment vous endormir.
-
----
-
-## 🆕 Nouveautés de la 2.0
-
-- **Nouveau look :** chaque mix a maintenant sa propre pochette. Le mix en cours s'affiche en haut de l'écran, vos mix s'ouvrent en grille de pochettes et la pochette brille doucement derrière vos sons.
-- **Paysages de rêve :** trois nouveaux sons pour le soir et pour la concentration : Horizon néon, Drone de minuit et Ronronnement de lampes. Et deux nouveaux mix prêts à l'emploi, Côte néon et Pluie de minuit.
-- **Siri dans votre langue :** Siri vous comprend désormais dans votre langue. Dites par exemple « Mets Pluie sur la tente dans Dreamwave » ou « Donne-moi plus de temps dans Dreamwave ».
-- **Une nouvelle icône,** et sur votre écran d'accueil l'app s'appelle désormais simplement Dreamwave.
-- **Vos mix restent les vôtres :** vos mix enregistrés restent tels quels, et vous pouvez donner à chacun une de vos photos comme pochette. Les nouveaux mix s'ajoutent tant qu'il reste de la place.
+**Gratuit pour commencer, Dreamwave Pro en option.** Commencez gratuitement avec 10 sons sélectionnés, le mixage 2 pistes, une minuterie de sommeil de 60 minutes, la Respiration carrée et une séance de Méditer de 10 minutes. Passez à Dreamwave Pro (mensuel, annuel avec essai gratuit de 7 jours ou achat unique À vie) pour tout débloquer. Vous avez acheté Dreamwave Radio avant la 2.1 ? Tout ce que vous avez acheté reste à vous pour toujours, sans frais supplémentaires.
 
 ---
 
 ## ✨ Ce qui la rend différente
 
-### 🎚️ Mélangez jusqu'à trois sons à la fois
+### 🎚️ Votre mix, votre soirée
 
-Pas une playlist - un mélange. Épinglez jusqu'à trois stations et réglez chaque niveau séparément. Pluie sur la tente au-dessus d'un orage lointain. Vent de nuit sous un feu de cheminée. La combinaison est tout l'intérêt.
+Pas une playlist figée - une table de mixage. Posez Pluie sur la tente sur Orage lointain, glissez Cheminée sous Train de nuit et réglez chaque niveau séparément jusqu'à retrouver la pièce dans laquelle vous avez envie de vous endormir. Mixez 2 pistes gratuitement, 3 si vous avez acheté avant la 2.1, ou jusqu'à 6 pistes avec Dreamwave Pro.
 
-### 💾 Des mix à portée de doigt
+### 🫧 Respirer guidé avec rythme haptique
 
-Commencez avec cinq mix tout prêts : Nuit de pluie, Concentration, Sommeil doux, Côte néon et Pluie de minuit. Ou gardez le vôtre : épinglez jusqu'à trois sons, réglez chaque niveau et touchez le signet à côté de Lecture. Chaque mix a sa propre pochette, et vous pouvez donner à n'importe quel mix enregistré une de vos photos. Vos mix s'ouvrent en grille de pochettes, et un toucher ramène n'importe lequel, niveaux compris.
+Respiration carrée, 4-7-8 Sommeil, Cohérente et Soupir apaisant avec une sphère lumineuse calme et des repères haptiques doux pour garder les yeux fermés. Votre mix d'ambiance peut continuer à jouer doucement en arrière-plan pendant que vous respirez.
 
-### 📚 Pour la concentration et les études
+### 🪷 Méditer et Sieste
 
-Les mêmes sons servent aussi le jour. Un bruit brun sous la pluie sur une fenêtre couvre les conversations au bureau, au café ou en colocation, pour vous concentrer, étudier ou lire.
+Un minuteur de méditation épuré avec des bols chantants doux et des carillons d'intervalle en option, plus des Siestes de 15, 20 ou 30 minutes qui estompent doucement vos sons de sommeil juste avant la cloche de réveil.
+
+### 🌅 Réveil en douceur et minuterie de 8 heures
+
+Faites glisser l'échelle de la minuterie ou choisissez un préréglage jusqu'à 8 heures avec Fondu prolongé, et voyez l'heure d'arrêt exacte sur l'écran verrouillé et dans la Dynamic Island. Réveillez-vous en douceur avec Bol tibétain, Oiseaux, Carillon ou Aube, un rappel configurable et un fondu préalable pour les sons encore actifs.
+
+### 💾 Mix enregistrés avec pochettes et widgets
+
+Commencez avec des mix tout prêts ou enregistrez les vôtres (2 gratuits, 8 pour les acheteurs d'avant la 2.1, jusqu'à 24 avec Pro) avec des pochettes personnalisées ou l'une de vos photos. Retrouvez n'importe quel mix d'un toucher - ou directement depuis un widget Quick Mix sur votre écran d'accueil ou écran verrouillé.
 
 ### 🔊 Le calme toute la nuit
 
-Pas de craquement, pas de raccord audible. Vos sons continuent, réguliers, aussi longtemps que vous en avez besoin : une longue nuit reste un son calme et continu, pas une piste qui recommence sans cesse. Le Vent de nuit monte et retombe en rafales. Avec Pluie lointaine, chaque goutte tombe à un endroit nouveau. Le Ronronnement fait des pauses, comme un chat.
+Pas de craquement, pas de raccord audible. Vos sons continuent régulièrement aussi longtemps que vous en avez besoin, pour dormir, vous concentrer, étudier ou doucement sous un podcast ou un livre audio avec « Jouer avec d'autres sons ».
 
-### 🗣️ Demandez, simplement
+### 🗣️ Siri et Raccourcis en 10 langues
 
-« Lance Dreamwave. » « Donne-moi plus de temps dans Dreamwave. » Siri et Raccourcis lancent votre son sans que vous ayez à regarder un écran lumineux. Siri vous comprend désormais dans votre langue, et tout ce que fait Siri existe aussi en raccourci, un son peut donc faire partie de votre rituel du soir.
+« Mets Pluie sur la tente dans Dreamwave. » « Donne-moi plus de temps dans Dreamwave. » Siri vous comprend dans les 10 langues de l'app, et chaque action fonctionne dans Raccourcis pour votre rituel du soir.
 
-### ⏱️ Une minuterie qui s'estompe
+### 🌙 Mode nuit et hors ligne sur iPhone et iPad
 
-Des préréglages pour les nuits habituelles, ou faites glisser l'échelle sur n'importe quelle durée de 1 à 120 minutes. Le mélange s'estompe au lieu de s'arrêter net, la minuterie ne vous réveille donc jamais en partant. Pendant qu'elle tourne, elle s'affiche sur l'écran verrouillé et dans la Dynamic Island, un coup d'œil suffit pour voir le temps restant.
-
-### 🌙 Mode nuit
-
-Atténue toute l'interface pour une chambre sombre, consulter la minuterie ne veut donc pas dire se prendre une lampe torche en pleine figure.
-
-### 📱 À l'aise sur iPhone et iPad
-
-Une seule appli, conçue pour les deux. Sur iPhone, elle reste accessible d'une main dans le noir. Sur iPad, la bibliothèque de sons s'ouvre en plein écran, toute la bibliothèque devant vous d'un coup.
-
-### 🎧 Joue sous vos podcasts
-
-Activez « Jouer avec d'autres sons » dans les réglages : votre mélange joue doucement sous un podcast ou un livre audio au lieu de l'arrêter. Désactivé par défaut.
+Le mode nuit assombrit toute l'interface presque jusqu'au noir pour que rien n'éblouisse dans une chambre sombre. Tout fonctionne directement sur votre appareil, sur iPhone comme sur iPad, sans aucune connexion requise.
 
 ### 🔒 Aucun compte, aucun réseau, aucune donnée
 
-Aucune inscription, aucune analyse, aucun serveur, et l'appli ne demande jamais votre micro. Une photo choisie comme pochette d'un mix reste sur votre appareil. L'appli ne collecte pas de données parce qu'elle n'a nulle part où les envoyer. Voir la [Politique de confidentialité](privacy_policy.md).
+Aucune inscription, aucune analyse, aucun serveur, et l'app ne demande jamais votre micro. Une photo choisie comme pochette d'un mix reste sur votre appareil. Voir la [Politique de confidentialité](privacy_policy.md).
 
 ---
 
@@ -80,8 +64,8 @@ Aucune inscription, aucune analyse, aucun serveur, et l'appli ne demande jamais 
 
 | | | |
 |:--:|:--:|:--:|
-| <img src="docs/img/shot-01.png" width="240" alt="Dormez à votre guise. Jusqu'à trois sons ensemble."> | <img src="docs/img/shot-02.png" width="240" alt="S'estompe une fois que vous dormez"> | <img src="docs/img/shot-03.png" width="240" alt="Tous les sons inclus. Un achat. Sans abonnement."> |
-| <img src="docs/img/shot-04.png" width="240" alt="Des mix tout prêts. Enregistrez les vôtres."> | <img src="docs/img/shot-05.png" width="240" alt="Conçue pour disparaître dans le noir"> | <img src="docs/img/shot-06.png" width="240" alt="La pièce réagit à ce que vous jouez"> |
+| <img src="docs/img/shot-01.png" width="240" alt="Endormez-vous à votre façon. Composez votre propre mix apaisant."> | <img src="docs/img/shot-02.png" width="240" alt="Respirez lentement. Même les yeux fermés."> | <img src="docs/img/shot-03.png" width="240" alt="Concentration calme et siestes en douceur."> |
+| <img src="docs/img/shot-04.png" width="240" alt="S'estompe doucement tout au long de la nuit."> | <img src="docs/img/shot-05.png" width="240" alt="Réveillez-vous en douceur aux carillons de l'aube."> | <img src="docs/img/shot-06.png" width="240" alt="Sons apaisants. Aucun compte. Aucune publicité."> |
 
 ---
 
@@ -100,17 +84,17 @@ Aucune inscription, aucune analyse, aucun serveur, et l'appli ne demande jamais 
 
 ## ❓ Questions fréquentes
 
+**Qu'est-ce qui est gratuit et qu'inclut Dreamwave Pro ?**
+
+Dreamwave Radio est gratuit pour commencer avec 10 sons sélectionnés, le mixage 2 pistes, 2 mix enregistrés, une minuterie de sommeil jusqu'à 60 minutes, la Respiration carrée et une séance de Méditer de 10 minutes. Dreamwave Pro en option (mensuel, annuel avec essai gratuit de 7 jours ou achat unique À vie) débloque les 34 sons, jusqu'à 6 pistes, 24 mix enregistrés, les quatre protocoles de Respirer avec rythme haptique, Méditer et Sieste complets, le Réveil, une minuterie de 8 heures avec Fondu prolongé et les widgets d'écran d'accueil.
+
+**J'ai acheté Dreamwave Radio avant la 2.1 - est-ce que je garde tout ?**
+
+Oui. Tout ce que vous avez acheté avant la 2.1 reste à vous pour toujours, sans frais supplémentaires : les 34 sons, le mixeur 3 pistes, jusqu'à 8 mix enregistrés avec pochettes, la minuterie de 120 minutes et les raccourcis Siri. Vous pouvez aussi débloquer les nouvelles fonctions Pro de la 2.1 à tout moment depuis les Réglages.
+
 **Pourquoi l'app s'appelle-t-elle Dreamwave sur mon écran d'accueil ?**
 
-Depuis la 2.0, le nom sous l'icône est simplement Dreamwave. L'app s'appelle toujours Dreamwave Radio, dans l'App Store comme dans l'app, et Siri comprend les deux noms.
-
-**Mes mix enregistrés restent-ils après la mise à jour ?**
-
-Oui. Vos mix enregistrés restent exactement tels quels. Les deux nouveaux mix prêts à l'emploi, Côte néon et Pluie de minuit, s'ajoutent tant qu'il reste de la place, et vous pouvez donner à chaque mix une de vos photos comme pochette.
-
-**La 2.0 est-elle payante si j'ai déjà l'app ?**
-
-Non. La 2.0 est une mise à jour gratuite pour tous ceux qui ont déjà Dreamwave Radio. Un seul achat, pour toujours : tous les sons, y compris ceux à venir, sont inclus.
+Le nom sous l'icône est simplement Dreamwave pour rester sobre sur votre écran d'accueil. L'app elle-même s'appelle Dreamwave Radio dans l'App Store comme dans l'app, et Siri comprend les deux noms.
 
 **L'app a-t-elle besoin d'accéder à mes photos ?**
 
@@ -118,7 +102,7 @@ Non. Quand vous choisissez une photo comme pochette d'un mix, le sélecteur de p
 
 **Fonctionne-t-elle hors ligne ?**
 
-Oui, entièrement. Chaque son est joué directement sur votre appareil, en mode avion comme dans le train ou dans un hôtel sans Wi-Fi.
+Oui, entièrement. Chaque son, séance de respiration, minuteur de méditation et carillon de réveil fonctionne directement sur votre appareil, en mode avion comme dans le train ou dans un hôtel sans Wi-Fi.
 
 **Peut-elle aider en cas d'acouphènes ?**
 
@@ -135,13 +119,13 @@ Beaucoup de gens utilisent un bruit doux pour que le sifflement dans les oreille
 
 ## 🌍 Langues
 
-Anglais, allemand, espagnol, français, italien, japonais, néerlandais, portugais du Brésil et chinois simplifié. Les noms des sons sont traduits aussi.
+Anglais, allemand, espagnol, français, italien, japonais, néerlandais, portugais du Brésil, chinois simplifié et chinois traditionnel. Les noms des sons, les raccourcis Siri et les widgets sont traduits aussi.
 
 ---
 
 ## 💬 Retours
 
-Ce dépôt est l'endroit du support. Il ne contient aucun code source : il existe pour les tickets, la documentation et la politique de confidentialité.
+Ce dépôt est l'endroit du support. Il ne contient aucun code source - il existe pour les tickets, la documentation et la politique de confidentialité.
 
 - [Signaler un bug](https://github.com/aloth/dreamwave-radio/issues/new?template=bug-report.md) - plantages, sons qui ne se lisent pas, tout ce qui ne fonctionne pas comme documenté
 - [Proposer une fonction](https://github.com/aloth/dreamwave-radio/issues/new?template=feature_request.md) - un son que vous voulez, un réglage qui vous manque

@@ -6,18 +6,22 @@ authors:
   - family-names: Loth
     given-names: Alexander
     orcid: "https://orcid.org/0009-0003-9327-6865"
-version: "2.0"
-date-released: "2026-11-16"
+version: "2.1.1"
+date-released: "2026-12-02"
 repository-code: "https://github.com/aloth/dreamwave-radio"
 url: "https://dreamwave.alexloth.com/"
 abstract: >
-  An iOS sleep-sound and white-noise app that layers up to three of 34 ambient sounds
-  with independent volumes, with five ready-made mixes and a cover for every mix.
-  Everything stays on the device. No account, no data collection.
+  An iOS sleep-sound, white-noise, breathing, and meditation app for iPhone and iPad
+  with 34 ambient sounds, multi-layer mixing, saved mixes with covers, guided breathing
+  with haptic pacing, a meditation and power-nap timer, a gentle wake-up alarm, an
+  extended-fade sleep timer, Home Screen widgets, and 10 languages. Everything stays on
+  the device with no account and no data collection.
 keywords:
   - sleep
   - white noise
   - ambient sound
+  - breathing
+  - meditation
   - audio
   - ios
   - swiftui

@@ -1,78 +1,62 @@
-🇺🇸 [English](README.md) | 🇩🇪 [Deutsch](README_de.md) | 🇪🇸 [Español](README_es.md) | 🇫🇷 [Français](README_fr.md) | 🇮🇹 [Italiano](README_it.md) | 🇯🇵 [日本語](README_ja.md) | 🇳🇱 **Nederlands** | 🇧🇷 [Português](README_pt-BR.md) | 🇨🇳 [中文](README_zh-Hans.md)
+🇺🇸 [English](README.md) | 🇩🇪 [Deutsch](README_de.md) | 🇪🇸 [Español](README_es.md) | 🇫🇷 [Français](README_fr.md) | 🇮🇹 [Italiano](README_it.md) | 🇯🇵 [日本語](README_ja.md) | 🇳🇱 **Nederlands** | 🇧🇷 [Português](README_pt-BR.md) | 🇨🇳 [简体中文](README_zh-Hans.md) | 🇹🇼 [繁體中文](README_zh-Hant.md)
 
-# <img src="docs/assets/app-icon.png" alt="" width="34" align="absmiddle"> Dreamwave Radio - Slaapgeluiden, witte ruis en ambient-mixer voor iPhone en iPad
+# <img src="docs/assets/app-icon.png" alt="" width="34" align="absmiddle"> Dreamwave Radio - Slaapgeluiden, witte ruis, ademen & mediteren voor iPhone en iPad
 
 [![Platform](https://img.shields.io/badge/Platform-iOS_17+-lightgrey?logo=apple)](https://www.apple.com/nl/ios/)
 [![Swift](https://img.shields.io/badge/Swift-5.0-orange?logo=swift&logoColor=white)](https://swift.org)
 [![Privacy](https://img.shields.io/badge/Verzamelde_data-Geen-brightgreen)](privacy_policy.md)
 
 <p align="center">
-  <img src="docs/assets/hero-devices.png" alt="Dreamwave Radio on iPhone: saved mixes with covers, three-sound mixer, and fading sleep timer" width="760">
+  <img src="docs/assets/hero-devices.png" alt="Dreamwave Radio op iPhone: mixer voor omgevingsgeluiden, begeleide adembol en meditatietimer" width="760">
 </p>
 
-**[dreamwave.alexloth.com](https://dreamwave.alexloth.com/)** · **[Privacy Policy](https://dreamwave.alexloth.com/privacy.html)**
+**[dreamwave.alexloth.com](https://dreamwave.alexloth.com/)** · **[Privacybeleid](https://dreamwave.alexloth.com/privacy.html)**
 
-**Meng omgevingsgeluiden tot je eigen mix en val in slaap op een timer. Geen account, geen tracking, niets verlaat je apparaat.**
+**Meng omgevingsgeluiden tot je eigen mix, vertraag met begeleid ademen, rust uit met mediteren en powernaps en word zachtjes wakker. Geen account, geen tracking, niets verlaat je apparaat.**
 
 [![Download in de App Store](https://img.shields.io/badge/Download_in_de-App_Store-0d96f6?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/id6790789119)
 
-**Eén keer kopen, voor altijd van jou.** Geen abonnement, geen advertenties, geen in-app-aankopen.
-
-De meeste slaapapps geven je een vaste afspeellijst en een maandelijkse rekening. Dreamwave Radio geeft je een mengpaneel. Leg regen over een haardvuur, zet een ventilator onder een nachttrein en regel elk niveau apart tot het klinkt als de kamer waarin je echt in slaap wilt vallen.
-
----
-
-## 🆕 Nieuw in 2.0
-
-- **Nieuwe look:** elke mix heeft nu een eigen cover. De mix die speelt staat bovenaan het scherm, je mixen openen als een raster van covers en de cover gloeit zacht achter je geluiden.
-- **Droomlandschappen:** drie nieuwe geluiden voor de avond en om je te concentreren: Neonhorizon, Middernachtdrone en Buizengebrom. Plus twee nieuwe kant-en-klare mixen, Neonkust en Middernachtregen.
-- **Siri in je eigen taal:** Siri begrijpt je nu in je eigen taal. Zeg bijvoorbeeld “Speel Regen op de tent in Dreamwave” of “Geef me meer tijd in Dreamwave”.
-- **Een nieuw icoon,** en op je beginscherm heet de app nu gewoon Dreamwave.
-- **Je mixen blijven van jou:** je bewaarde mixen blijven zoals ze zijn, en je kunt elke mix een eigen foto als cover geven. De nieuwe mixen komen erbij zolang er plaats is.
+**Gratis starten, optioneel Dreamwave Pro.** Begin gratis met 10 geselecteerde geluiden, 2-laags mixen, een slaaptimer van 60 minuten, Box-ademhaling en een Mediteren-sessie van 10 minuten. Upgrade naar Dreamwave Pro (maandelijks, jaarlijks met 7 dagen gratis proefperiode of eenmalig Levenslang) om alles te ontgrendelen. Dreamwave Radio vóór 2.1 gekocht? Alles wat je hebt gekocht blijft voor altijd zonder extra kosten van jou.
 
 ---
 
 ## ✨ Wat het anders maakt
 
-### 🎚️ Meng tot drie geluiden tegelijk
+### 🎚️ Jouw mix, jouw avond
 
-Geen afspeellijst - een mix. Zet tot drie stations vast en regel elk niveau apart. Regen op de tent boven verre donder. Nachtwind onder een haardvuur. De combinatie is waar het om gaat.
+Geen vaste afspeellijst - een mengpaneel. Leg Regen op de tent over Verre donder, zet Haardvuur onder Nachttrein en regel elk niveau apart tot het klinkt als de kamer waarin je in slaap wilt vallen. Meng 2 lagen gratis, 3 als vroege koper of tot 6 lagen met Dreamwave Pro.
 
-### 💾 Mixen met één tik
+### 🫧 Begeleid Ademen met haptisch ritme
 
-Begin met vijf kant-en-klare mixen: Regennacht, Focus, Zacht inslapen, Neonkust en Middernachtregen. Of bewaar je eigen mix: zet tot drie geluiden vast, regel elk niveau en tik op de bladwijzer naast Afspelen. Elke mix heeft een eigen cover, en elke bewaarde mix kun je een eigen foto geven. Je mixen openen als een raster van covers, en met één tik haal je ze terug, niveaus inbegrepen.
+Box-ademhaling, 4-7-8 Slaap, Coherent en Kalme zucht met een rustig gloeiende bol en zachte haptische begeleiding zodat je je ogen dicht kunt houden. Je omgevingsmix kan tijdens het ademen zacht op de achtergrond blijven doorspelen.
 
-### 📚 Voor focus en studeren
+### 🪷 Mediteren & Powernap
 
-Dezelfde geluiden werken ook overdag. Bruine ruis onder regen op het raam dekt gepraat af op kantoor, in een café of in huis, zodat je je kunt concentreren, studeren of lezen.
+Een stille meditatietimer met zachte klankschalen en optionele intervalbellen, plus Powernaps van 15, 20 of 30 minuten die je slaapgeluiden vlak voor de wekbel zachtjes laten uitfaden.
+
+### 🌅 Zachte Wekker & 8-uurs slaaptimer
+
+Sleep de timerschaal of kies een voorinstelling tot 8 uur met Lang uitfaden, en zie de exacte eindtijd op het toegangsscherm en in het Dynamic Island. Word zachtjes wakker met Klankschaal, Ochtendvogels, Windgong of Ochtendlicht, instelbare sluimertijd en vooraf uitfaden voor geluiden die nog spelen.
+
+### 💾 Bewaarde mixen met covers & widgets
+
+Begin met kant-en-klare mixen of bewaar je eigen mixen (2 gratis, 8 voor vroege kopers, tot 24 met Pro) met eigen covers of een eigen foto. Haal elke mix met één tik terug - of direct vanaf een Quick Mix-widget op je beginscherm of toegangsscherm.
 
 ### 🔊 De hele nacht rustig
 
-Geen tikjes, geen hoorbare overgang. Je geluiden lopen gelijkmatig door zolang je ze nodig hebt, zodat een lange nacht één rustig, doorlopend geluid blijft in plaats van een track die steeds opnieuw begint. Nachtwind zwelt aan en neemt af in vlagen. Bij Verre regen valt elke druppel ergens anders. Spinnende kat pauzeert zoals een kat dat doet.
+Geen tikjes, geen hoorbare overgang. Je geluiden lopen gelijkmatig door zolang je ze nodig hebt, om te slapen, je te concentreren, te studeren of zacht onder een podcast of luisterboek via "Samen met andere audio afspelen".
 
-### 🗣️ Vraag het gewoon
+### 🗣️ Siri & Opdrachten in 10 talen
 
-“Speel regen in Dreamwave.” “Geef me meer tijd in Dreamwave.” Siri en Opdrachten starten je geluid, zonder dat je naar een fel scherm hoeft te kijken. Siri begrijpt je nu in je eigen taal, en alles wat Siri kan is ook een opdracht, zodat een geluid deel kan worden van je avondroutine.
+“Speel Regen op de tent in Dreamwave.” “Geef me meer tijd in Dreamwave.” Siri begrijpt je in alle 10 talen van de app, en elke actie werkt in Opdrachten voor je avondroutine.
 
-### ⏱️ Een timer die wegvaagt
+### 🌙 Nachtmodus & offline op iPhone en iPad
 
-Voorinstellingen voor de gewone nachten, of sleep de schaal naar elke duur van 1 tot 120 minuten. De mix vervaagt in plaats van abrupt te stoppen, dus de timer maakt je nooit wakker bij zijn vertrek. Zolang hij aan staat, staat hij op het toegangsscherm en in de Dynamic Island, één blik en je weet hoeveel er nog rest.
-
-### 🌙 Nachtmodus
-
-Dimt de hele interface voor een donkere slaapkamer, zodat de timer checken niet betekent dat je een zaklamp in je gezicht schijnt.
-
-### 📱 Thuis op iPhone en iPad
-
-Eén app, voor allebei gebouwd. Op de iPhone blijft alles in het donker met één hand bereikbaar. Op de iPad opent de geluidsbibliotheek schermvullend, met de hele bibliotheek in één keer voor je.
-
-### 🎧 Speelt mee met podcasts
-
-Zet "Samen met andere audio afspelen" aan in de instellingen, dan speelt je mix zacht onder een podcast of luisterboek in plaats van die te stoppen. Standaard uit.
+De nachtmodus dimt de hele interface bijna tot zwart zodat niets verblindt in een donkere kamer. Alles speelt rechtstreeks op je apparaat, op zowel iPhone als iPad, zonder verbinding nodig.
 
 ### 🔒 Geen account, geen netwerk, geen data
 
-Geen aanmelding, geen analyse, geen server, en de app vraagt nooit om je microfoon. Een foto die je als cover van een mix kiest, blijft op je apparaat. De app verzamelt geen data omdat hij nergens heen kan sturen. Zie het [Privacybeleid](privacy_policy.md).
+Geen aanmelding, geen analyse, geen server, en de app vraagt nooit om je microfoon. Een foto die je als cover van een mix kiest, blijft op je apparaat. Zie het [Privacybeleid](privacy_policy.md).
 
 ---
 
@@ -80,8 +64,8 @@ Geen aanmelding, geen analyse, geen server, en de app vraagt nooit om je microfo
 
 | | | |
 |:--:|:--:|:--:|
-| <img src="docs/img/shot-01.png" width="240" alt="Val in slaap zoals jij wilt. Tot drie geluiden tegelijk."> | <img src="docs/img/shot-02.png" width="240" alt="Vervaagt nadat je weg bent"> | <img src="docs/img/shot-03.png" width="240" alt="Alle geluiden inbegrepen. Eén keer betalen. Geen abonnement."> |
-| <img src="docs/img/shot-04.png" width="240" alt="Kant-en-klare mixen. Bewaar je eigen mix."> | <img src="docs/img/shot-05.png" width="240" alt="Gemaakt om te verdwijnen in het donker"> | <img src="docs/img/shot-06.png" width="240" alt="De kamer reageert op wat je speelt"> |
+| <img src="docs/img/shot-01.png" width="240" alt="Val in slaap zoals jij wilt. Stel je eigen rustige mix samen."> | <img src="docs/img/shot-02.png" width="240" alt="Adem rustig. Ook met je ogen dicht."> | <img src="docs/img/shot-03.png" width="240" alt="Stille focus en zachte Powernaps."> |
+| <img src="docs/img/shot-04.png" width="240" alt="Vaagt de hele nacht lang zachtjes weg."> | <img src="docs/img/shot-05.png" width="240" alt="Word zachtjes wakker met rustige ochtendklanken."> | <img src="docs/img/shot-06.png" width="240" alt="Rustgevende geluiden. Geen account. Geen advertenties."> |
 
 ---
 
@@ -100,17 +84,17 @@ Geen aanmelding, geen analyse, geen server, en de app vraagt nooit om je microfo
 
 ## ❓ Veelgestelde vragen
 
+**Wat is gratis en wat zit er in Dreamwave Pro?**
+
+Dreamwave Radio is gratis te starten met 10 geselecteerde geluiden, 2-laags mixen, 2 bewaarde mixen, een slaaptimer tot 60 minuten, Box-ademhaling en een Mediteren-sessie van 10 minuten. Optioneel Dreamwave Pro (maandelijks, jaarlijks met 7 dagen gratis proefperiode of eenmalig Levenslang) ontgrendelt alle 34 geluiden, tot 6 lagen, 24 bewaarde mixen, alle vier de Ademen-protocollen met haptisch ritme, volledig Mediteren en Powernap, Wekker, een 8-uurs Lang uitfaden-timer en beginschermwidgets.
+
+**Ik heb Dreamwave Radio vóór 2.1 gekocht - behoud ik alles?**
+
+Ja. Alles wat je vóór 2.1 hebt gekocht blijft voor altijd zonder extra kosten van jou: alle 34 geluiden, de 3-laags mixer, tot 8 bewaarde mixen met covers, de 120-minuten slaaptimer en Siri-opdrachten. Je kunt de nieuwe 2.1 Pro-functies ook op elk moment ontgrendelen via Instellingen.
+
 **Waarom heet de app Dreamwave op mijn beginscherm?**
 
-Sinds 2.0 staat onder het icoon gewoon Dreamwave. De app zelf heet nog steeds Dreamwave Radio, in de App Store en in de app, en Siri begrijpt beide namen.
-
-**Blijven mijn bewaarde mixen na de update bewaard?**
-
-Ja. Je bewaarde mixen blijven precies zoals ze zijn. De twee nieuwe kant-en-klare mixen, Neonkust en Middernachtregen, komen erbij zolang er plaats is, en je kunt elke mix een eigen foto als cover geven.
-
-**Kost 2.0 iets als ik de app al heb?**
-
-Nee. 2.0 is een gratis update voor iedereen die Dreamwave Radio al heeft. Eén keer kopen, voor altijd van jou: alle geluiden en alle toekomstige geluiden zitten erbij.
+Het label onder het icoon is gewoon Dreamwave zodat het strak blijft op je beginscherm. De app zelf heet Dreamwave Radio in de App Store en in de app, en Siri begrijpt beide namen.
 
 **Heeft de app toegang tot mijn foto's nodig?**
 
@@ -118,7 +102,7 @@ Nee. Als je een foto als cover van een mix kiest, geeft de fotokiezer van het sy
 
 **Werkt de app offline?**
 
-Ja, helemaal. Elk geluid speelt rechtstreeks op je apparaat, dus het werkt in vliegtuigmodus, in de trein of in een hotel zonder wifi.
+Ja, helemaal. Elk geluid, elke ademsessie, meditatietimer en wekklank speelt rechtstreeks op je apparaat, dus het werkt in vliegtuigmodus, in de trein of in een hotel zonder wifi.
 
 **Kan de app helpen bij tinnitus?**
 
@@ -135,13 +119,13 @@ Veel mensen gebruiken zachte ruis om oorsuizen minder op te laten vallen, en Dre
 
 ## 🌍 Talen
 
-Engels, Duits, Spaans, Frans, Italiaans, Japans, Nederlands, Braziliaans Portugees en vereenvoudigd Chinees. Ook de namen van de geluiden zijn vertaald.
+Engels, Duits, Spaans, Frans, Italiaans, Japans, Nederlands, Braziliaans Portugees, vereenvoudigd Chinees en traditioneel Chinees. Ook geluidsnamen, Siri-opdrachten en widgets zijn vertaald.
 
 ---
 
 ## 💬 Feedback
 
-Deze repository is waar de ondersteuning gebeurt. Er staat geen broncode in: hij bestaat voor meldingen, documentatie en het privacybeleid.
+Deze repository is waar de ondersteuning gebeurt. Er staat geen broncode in - hij bestaat voor meldingen, documentatie en het privacybeleid.
 
 - [Een bug melden](https://github.com/aloth/dreamwave-radio/issues/new?template=bug-report.md) - crashes, geluiden die niet spelen, alles wat niet werkt zoals beschreven
 - [Een functie voorstellen](https://github.com/aloth/dreamwave-radio/issues/new?template=feature_request.md) - een geluid dat je wilt, een instelling die je mist
