@@ -54,6 +54,10 @@ Kein Knacksen, kein hörbarer Übergang. Deine Klänge laufen so lange gleichmä
 
 Der Nachtmodus dimmt die gesamte Oberfläche fast auf Schwarz, damit im dunklen Zimmer nichts blendet. Alles spielt direkt auf deinem Gerät, auf iPhone und iPad, ganz ohne Verbindung.
 
+### 🖥️ Studio-Konsole für iPhone Duo, iPad & Mac
+
+Auf großen Displays öffnet sich Dreamwave Radio als ruhige Studio-Konsole mit deiner Klangbibliothek neben dem Live-Mixer, Now-Playing-Cover und direkten Schnell-Timern für 15, 30, 45 und 60 Minuten. Dynamische Warm-Noir-Hintergründe passen sich sanft deinem Mix an und bleiben dabei angenehm dunkel für das Schlafzimmer.
+
 ### 🔒 Kein Konto, kein Netz, keine Daten
 
 Keine Anmeldung, keine Analyse, kein Server, und die App fragt nie nach deinem Mikrofon. Ein Foto, das du als Cover eines Mixes wählst, bleibt auf deinem Gerät. Siehe die [Datenschutzerklärung](privacy_policy.md).
@@ -66,6 +70,10 @@ Keine Anmeldung, keine Analyse, kein Server, und die App fragt nie nach deinem M
 |:--:|:--:|:--:|
 | <img src="docs/img/shot-01.png" width="240" alt="Schlaf ein, wie du willst. Misch dir deine ruhige Klangwelt."> | <img src="docs/img/shot-02.png" width="240" alt="Atme langsam. Auch mit geschlossenen Augen."> | <img src="docs/img/shot-03.png" width="240" alt="Ruhiger Fokus und sanfte Power Naps."> |
 | <img src="docs/img/shot-04.png" width="240" alt="Blendet die ganze Nacht lang sanft aus."> | <img src="docs/img/shot-05.png" width="240" alt="Wach sanft mit leisen Morgenklängen auf."> | <img src="docs/img/shot-06.png" width="240" alt="Beruhigende Klänge. Kein Konto. Keine Werbung."> |
+
+| iPhone Duo Studio-Konsole | iPad 13" & Mac Studio-Konsole |
+|:--:|:--:|
+| <img src="docs/img/shot-iphone-duo.png" width="380" alt="Dreamwave Radio 2.2 Studio-Konsole auf iPhone Duo mit Live-Mixer und Schnell-Timern"> | <img src="docs/img/shot-ipad-13.png" width="340" alt="Dreamwave Radio 2.2 Studio-Konsole auf iPad 13 Zoll mit Warm-Noir-Hintergrund und Schnell-Timern"> |
 
 ---
 

@@ -54,6 +54,10 @@
 
 夜间模式将整个界面调暗至接近纯黑，在漆黑房间里不会刺眼。所有功能都在 iPhone 和 iPad 上直接于设备本地运行，无需联网。
 
+### 🖥️ 面向 iPhone Duo、iPad 与 Mac 的 Studio Console
+
+在大屏幕上，Dreamwave Radio 展开为宁静的 Studio Console，将声音库与实时混音台、正在播放封面以及 15、30、45、60 分钟一键睡眠定时并排呈现。动态 Warm Noir 暗夜背景随当前混音柔和变化，在黑暗卧室中依然舒适不刺眼。
+
 ### 🔒 没有账户、没有网络、没有数据
 
 没有注册，没有分析，没有服务器，应用也从不请求麦克风权限。你选作混音封面的照片会留在你的设备上。请参阅[隐私政策](privacy_policy.md)。
@@ -66,6 +70,10 @@
 |:--:|:--:|:--:|
 | <img src="docs/img/shot-01.png" width="240" alt="用你的方式入睡。层叠你的专属舒缓混音。"> | <img src="docs/img/shot-02.png" width="240" alt="放慢呼吸。闭上眼睛也可以。"> | <img src="docs/img/shot-03.png" width="240" alt="安静专注与柔和唤醒的小憩。"> |
 | <img src="docs/img/shot-04.png" width="240" alt="整夜陪伴，轻柔淡出。"> | <img src="docs/img/shot-05.png" width="240" alt="在轻柔的晨光钟声中温柔醒来。"> | <img src="docs/img/shot-06.png" width="240" alt="舒缓的声音。无需账户。没有广告。"> |
+
+| iPhone Duo Studio Console | iPad 13" 与 Mac Studio Console |
+|:--:|:--:|
+| <img src="docs/img/shot-iphone-duo.png" width="380" alt="Dreamwave Radio 2.2 在 iPhone Duo 上的 Studio Console 与快捷定时"> | <img src="docs/img/shot-ipad-13.png" width="340" alt="Dreamwave Radio 2.2 在 13 英寸 iPad 上的 Studio Console 与 Warm Noir 暗夜背景"> |
 
 ---
 

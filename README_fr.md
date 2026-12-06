@@ -54,6 +54,10 @@ Pas de craquement, pas de raccord audible. Vos sons continuent régulièrement a
 
 Le mode nuit assombrit toute l'interface presque jusqu'au noir pour que rien n'éblouisse dans une chambre sombre. Tout fonctionne directement sur votre appareil, sur iPhone comme sur iPad, sans aucune connexion requise.
 
+### 🖥️ Console Studio pour iPhone Duo, iPad et Mac
+
+Sur grand écran, Dreamwave Radio s'ouvre en Console Studio apaisante avec votre bibliothèque de sons à côté du mixeur en direct, de la pochette en cours et de minuteurs rapides en un geste de 15, 30, 45 et 60 minutes. Les fonds Warm Noir s'adaptent en douceur à votre ambiance tout en préservant l'obscurité de la chambre.
+
 ### 🔒 Aucun compte, aucun réseau, aucune donnée
 
 Aucune inscription, aucune analyse, aucun serveur, et l'app ne demande jamais votre micro. Une photo choisie comme pochette d'un mix reste sur votre appareil. Voir la [Politique de confidentialité](privacy_policy.md).
@@ -66,6 +70,10 @@ Aucune inscription, aucune analyse, aucun serveur, et l'app ne demande jamais vo
 |:--:|:--:|:--:|
 | <img src="docs/img/shot-01.png" width="240" alt="Endormez-vous à votre façon. Composez votre propre mix apaisant."> | <img src="docs/img/shot-02.png" width="240" alt="Respirez lentement. Même les yeux fermés."> | <img src="docs/img/shot-03.png" width="240" alt="Concentration calme et siestes en douceur."> |
 | <img src="docs/img/shot-04.png" width="240" alt="S'estompe doucement tout au long de la nuit."> | <img src="docs/img/shot-05.png" width="240" alt="Réveillez-vous en douceur aux carillons de l'aube."> | <img src="docs/img/shot-06.png" width="240" alt="Sons apaisants. Aucun compte. Aucune publicité."> |
+
+| Console Studio sur iPhone Duo | Console Studio sur iPad 13" et Mac |
+|:--:|:--:|
+| <img src="docs/img/shot-iphone-duo.png" width="380" alt="Dreamwave Radio 2.2 Console Studio sur iPhone Duo avec mixeur en direct et minuteurs rapides"> | <img src="docs/img/shot-ipad-13.png" width="340" alt="Dreamwave Radio 2.2 Console Studio sur iPad 13 pouces avec fond Warm Noir"> |
 
 ---
 

@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dreamwave Radio - Sleep Sounds, White Noise, Breathing &amp; Meditation for iPhone &amp; iPad</title>
-<meta name="description" content="Free to start on iPhone and iPad. Layer ambient sleep sounds into your own mix, slow down with guided breathing, rest with meditation and power naps, and wake softly. 10 languages, zero data collection.">
+<title>Dreamwave Radio - Sleep Sounds, White Noise, Breathing &amp; Meditation for iPhone, iPad &amp; Mac</title>
+<meta name="description" content="Free to start on iPhone, iPhone Duo, iPad, and Apple Silicon Mac. Layer ambient sleep sounds in the calm Studio Console with Warm Noir backdrops and quick sleep timers, slow down with guided breathing, rest with meditation and power naps, and wake softly. 10 languages, zero data collection.">
 <meta property="og:site_name" content="Dreamwave Radio">
 <meta property="og:title" content="Dreamwave Radio - Mix your own night">
-<meta property="og:description" content="Layer rain over a fireplace, slow down with haptic breathing, rest with meditation and power naps, and wake to gentle chimes. Free to start on iPhone and iPad, zero data collection.">
+<meta property="og:description" content="Layer rain over a fireplace in the calm Studio Console on iPhone Duo, iPad, and Mac, slow down with haptic breathing, rest with meditation and power naps, and wake to gentle chimes. Free to start, zero data collection.">
 <meta property="og:image" content="https://dreamwave.alexloth.com/assets/social-preview.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -86,6 +86,12 @@ h2{text-align:center;font-size:clamp(1.5rem,4vw,2.3rem);font-weight:800;margin-b
 .shot-rail img{width:236px;flex-shrink:0;border-radius:22px;scroll-snap-align:center;border:1px solid rgba(255,255,255,0.09);box-shadow:0 18px 50px rgba(0,0,0,0.55)}
 .shot-hint{text-align:center;color:var(--muted);font-size:0.85rem;margin-top:6px}
 @media(min-width:900px){.shot-rail{justify-content:center;flex-wrap:nowrap}.shot-hint{display:none}}
+.wide-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:22px;max-width:980px;margin:28px auto 0}
+.wide-card{background:rgba(255,255,255,0.035);border:1px solid rgba(255,255,255,0.085);border-radius:18px;padding:18px;text-align:center}
+.wide-card img{width:100%;height:auto;border-radius:14px;display:block;margin:0 auto 12px}
+.wide-card h3{font-size:1.02rem;font-weight:700;margin-bottom:4px;color:#fff}
+.wide-card p{font-size:0.9rem;color:var(--muted)}
+@media(max-width:780px){.wide-grid{grid-template-columns:1fr}}
 .features{background:linear-gradient(180deg,#0a0812,#0d0a18)}
 .feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(272px,1fr));gap:22px;max-width:980px;margin:0 auto}
 .feature-card{background:rgba(255,255,255,0.035);border:1px solid rgba(255,255,255,0.075);border-radius:17px;padding:30px 24px;text-align:center;transition:transform .2s,border-color .2s}
@@ -146,11 +152,11 @@ footer p{margin-bottom:9px}
   "@context": "https://schema.org",
   "@type": "MobileApplication",
   "name": "Dreamwave Radio",
-  "operatingSystem": "iOS 17.0",
+  "operatingSystem": "iOS 17.0+, iPadOS 17.0+, macOS (Apple Silicon)",
   "applicationCategory": "HealthApplication",
-  "description": "Free to start on iPhone and iPad. Layer ambient sleep sounds into your own mix, slow down with guided breathing and haptic pacing, rest with meditation and power naps, and wake softly. 34 sounds, 10 languages, zero data collection.",
-  "softwareVersion": "2.1.1",
-  "datePublished": "2026-12-02",
+  "description": "Free to start on iPhone, iPhone Duo, iPad, and Apple Silicon Mac. Studio Console with Warm Noir backdrops and one-tap sleep timers, 34 ambient sleep sounds, guided breathing with haptic pacing, meditation and power naps, and a gentle wake-up alarm. 10 languages, zero data collection.",
+  "softwareVersion": "2.2",
+  "datePublished": "2026-12-06",
   "image": "https://dreamwave.alexloth.com/assets/social-preview.jpg",
   "url": "https://dreamwave.alexloth.com/",
   "downloadUrl": "https://apps.apple.com/app/id6790789119",
@@ -221,7 +227,7 @@ footer p{margin-bottom:9px}
     <img src="assets/app-icon.png" alt="Dreamwave Radio app icon" class="app-icon" width="56" height="56">
     <span class="brand-name">Dreamwave Radio</span>
   </div>
-  <div class="hero-badge">🌙 Sleep, Breathe &amp; Meditate for iPhone &amp; iPad</div>
+  <div class="hero-badge">🌙 Sleep, Breathe &amp; Meditate for iPhone, iPhone Duo, iPad &amp; Mac</div>
   <h1>Mix your <span>own night.</span></h1>
   <p>Fall asleep to soft rain on a tent, slow down with eyes-closed breathing, rest with a quiet meditation or power nap, and wake to gentle dawn chimes. Everything stays privately on your device.</p>
   <p class="hero-tagline">34 ambient sounds &middot; Guided Breathe &middot; Meditate &amp; Power Nap &middot; Wake-up Alarm &middot; 10&nbsp;languages</p>
@@ -271,6 +277,18 @@ footer p{margin-bottom:9px}
     <img src="img/shot-06.png" alt="Soothing sounds. No account. No ads." loading="lazy">
   </div>
   <p class="shot-hint">Scroll sideways &rarr;</p>
+  <div class="wide-grid">
+    <div class="wide-card">
+      <img src="img/shot-iphone-duo.png" alt="Dreamwave Radio 2.2 Studio Console on iPhone Duo with live mixer and one-tap 15, 30, 45, and 60-minute sleep timers" width="1100" height="774" loading="lazy">
+      <h3>iPhone Duo Studio Console</h3>
+      <p>Your sound library beside a live mixer with one-tap 15, 30, 45, and 60-minute sleep timers.</p>
+    </div>
+    <div class="wide-card">
+      <img src="img/shot-ipad-13.png" alt="Dreamwave Radio 2.2 Studio Console on iPad 13-inch with dynamic Warm Noir ambient backdrop" width="900" height="1200" loading="lazy">
+      <h3>iPad 13&quot; &amp; Mac Studio Console</h3>
+      <p>Dynamic dark-room Warm Noir backdrops with Now Playing artwork and quick sleep timers.</p>
+    </div>
+  </div>
 </section>
 
 <section class="features">
@@ -319,8 +337,8 @@ footer p{margin-bottom:9px}
     </div>
     <div class="feature-card">
       <div class="feature-icon">🌙</div>
-      <h3>Night mode &amp; offline</h3>
-      <p>Dims the entire interface to near black and plays completely on your device - in airplane mode, on a train, or in a hotel without Wi-Fi.</p>
+      <h3>Studio Console &amp; Warm Noir</h3>
+      <p>On iPhone Duo, iPad, and Apple Silicon Mac, browse sounds beside a live mixer with one-tap 15, 30, 45, and 60-minute sleep timers and dark-room Warm Noir backdrops - completely offline.</p>
     </div>
   </div>
 </section>
@@ -430,7 +448,7 @@ footer p{margin-bottom:9px}
   <div class="moon">🌙</div>
   <h2>For quieter nights</h2>
   <p>Free to start. No account, no ads, no tracking. Everything stays on your device.</p>
-  <p class="platforms">34 ambient sounds &middot; Breathe &amp; Meditate &middot; Requires iOS 17 or later &middot; iPhone and iPad &middot; 10 languages</p>
+  <p class="platforms">34 ambient sounds &middot; Studio Console &middot; Breathe &amp; Meditate &middot; Requires iOS 17 or later &middot; iPhone, iPhone Duo, iPad &amp; Mac &middot; 10 languages</p>
   <a class="appstore" href="https://apps.apple.com/app/id6790789119" aria-label="Download Dreamwave Radio on the App Store" style="margin-bottom:26px">
     <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" width="168" height="56">
   </a>

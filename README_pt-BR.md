@@ -54,6 +54,10 @@ Sem estalos, sem emendas audíveis. Seus sons continuam tocando de forma uniform
 
 O modo noturno escurece toda a interface quase até o preto para nada ofuscar em um quarto escuro. Tudo toca direto no seu aparelho, tanto no iPhone quanto no iPad, sem precisar de conexão.
 
+### 🖥️ Console de Estúdio para iPhone Duo, iPad e Mac
+
+Em telas amplas, o Dreamwave Radio abre um calmo Console de Estúdio com sua biblioteca de sons ao lado do mixer ao vivo, arte da mistura atual e temporizadores rápidos em um toque de 15, 30, 45 e 60 minutos. Fundos dinâmicos Warm Noir acompanham sua mistura suavemente mantendo o quarto escuro e sem brilho incômodo.
+
 ### 🔒 Sem conta, sem rede, sem dados
 
 Sem cadastro, sem análise, sem servidor, e o app nunca pede acesso ao microfone. A foto que você escolhe como capa de um mix fica no seu aparelho. Veja a [Política de Privacidade](privacy_policy.md).
@@ -66,6 +70,10 @@ Sem cadastro, sem análise, sem servidor, e o app nunca pede acesso ao microfone
 |:--:|:--:|:--:|
 | <img src="docs/img/shot-01.png" width="240" alt="Durma do seu jeito. Monte seu próprio mix tranquilo."> | <img src="docs/img/shot-02.png" width="240" alt="Respire devagar. Mesmo de olhos fechados."> | <img src="docs/img/shot-03.png" width="240" alt="Foco sereno e Power Naps suaves."> |
 | <img src="docs/img/shot-04.png" width="240" alt="Vai sumindo suavemente a noite inteira."> | <img src="docs/img/shot-05.png" width="240" alt="Acorde suavemente com sinos calmos do amanhecer."> | <img src="docs/img/shot-06.png" width="240" alt="Sons relaxantes. Sem conta. Sem anúncios."> |
+
+| Console de Estúdio no iPhone Duo | Console de Estúdio no iPad 13" e Mac |
+|:--:|:--:|
+| <img src="docs/img/shot-iphone-duo.png" width="380" alt="Dreamwave Radio 2.2 Console de Estúdio no iPhone Duo com mixer ao vivo e temporizadores rápidos"> | <img src="docs/img/shot-ipad-13.png" width="340" alt="Dreamwave Radio 2.2 Console de Estúdio no iPad de 13 polegadas com fundo Warm Noir"> |
 
 ---
 

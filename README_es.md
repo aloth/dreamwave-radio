@@ -54,6 +54,10 @@ Sin chasquidos, sin cortes audibles. Tus sonidos siguen sonando de forma uniform
 
 El modo noche atenúa toda la interfaz casi hasta el negro para que nada deslumbre en una habitación a oscuras. Todo suena directamente en tu dispositivo, tanto en iPhone como en iPad, sin necesidad de conexión.
 
+### 🖥️ Consola de estudio para iPhone Duo, iPad y Mac
+
+En pantallas amplias, Dreamwave Radio se abre como una serena Consola de estudio con tu biblioteca de sonidos junto al mezclador en vivo, la portada activa y temporizadores rápidos de un toque de 15, 30, 45 y 60 minutos. Los fondos Warm Noir se adaptan con suavidad a tu mezcla manteniendo la habitación oscura y sin deslumbramientos.
+
 ### 🔒 Sin cuenta, sin red, sin datos
 
 No hay registro, ni analítica, ni servidor, y la app nunca te pide el micrófono. La foto que elijas como portada de una mezcla se queda en tu dispositivo. Consulta la [Política de privacidad](privacy_policy.md).
@@ -66,6 +70,10 @@ No hay registro, ni analítica, ni servidor, y la app nunca te pide el micrófon
 |:--:|:--:|:--:|
 | <img src="docs/img/shot-01.png" width="240" alt="Duérmete a tu manera. Combina tu propia mezcla tranquila."> | <img src="docs/img/shot-02.png" width="240" alt="Respira despacio. Incluso con los ojos cerrados."> | <img src="docs/img/shot-03.png" width="240" alt="Concentración tranquila y siestas suaves."> |
 | <img src="docs/img/shot-04.png" width="240" alt="Se atenúa con suavidad durante toda la noche."> | <img src="docs/img/shot-05.png" width="240" alt="Despierta suavemente con tonos serenos del alba."> | <img src="docs/img/shot-06.png" width="240" alt="Sonidos relajantes. Sin cuenta. Sin anuncios."> |
+
+| Consola de estudio en iPhone Duo | Consola de estudio en iPad 13" y Mac |
+|:--:|:--:|
+| <img src="docs/img/shot-iphone-duo.png" width="380" alt="Dreamwave Radio 2.2 Consola de estudio en iPhone Duo con mezclador y temporizadores rápidos"> | <img src="docs/img/shot-ipad-13.png" width="340" alt="Dreamwave Radio 2.2 Consola de estudio en iPad de 13 pulgadas con fondo Warm Noir"> |
 
 ---
 

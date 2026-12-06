@@ -54,6 +54,10 @@
 
 ナイトモードは画面全体をほぼ黒まで暗くするので、暗い寝室でもまぶしくありません。すべての機能は通信なしでデバイス上でそのまま動き、iPhone でも iPad でも使えます。
 
+### 🖥️ iPhone Duo・iPad・Mac向けスタジオコンソール
+
+広い画面では、サウンドライブラリとライブミキサー、再生中アートワーク、15・30・45・60分のワンタップクイックタイマーを並べた落ち着いたスタジオコンソールが広がります。ダイナミックなWarm Noirの背景がミックスに合わせてやわらかく移ろい、暗い寝室でも眩しくありません。
+
 ### 🔒 アカウントなし、通信なし、データなし
 
 サインアップも、解析も、サーバーもなく、マイクへのアクセスを求めることもありません。ミックスのカバーに選んだ写真は、あなたのデバイスの中にとどまります。[プライバシーポリシー](privacy_policy.md)をご覧ください。
@@ -66,6 +70,10 @@
 |:--:|:--:|:--:|
 | <img src="docs/img/shot-01.png" width="240" alt="あなたらしく眠りへ。穏やかなミックスを自由に重ねて。"> | <img src="docs/img/shot-02.png" width="240" alt="ゆっくり呼吸。目を閉じたままでも。"> | <img src="docs/img/shot-03.png" width="240" alt="静かな集中と、やさしいパワーナップ。"> |
 | <img src="docs/img/shot-04.png" width="240" alt="ひと晩じゅう、そっとフェードアウト。"> | <img src="docs/img/shot-05.png" width="240" alt="やさしい朝の音色で穏やかに目覚める。"> | <img src="docs/img/shot-06.png" width="240" alt="心地よいサウンド。アカウントなし。広告なし。"> |
+
+| iPhone Duo スタジオコンソール | iPad 13" & Mac スタジオコンソール |
+|:--:|:--:|
+| <img src="docs/img/shot-iphone-duo.png" width="380" alt="Dreamwave Radio 2.2 iPhone Duo スタジオコンソールとクイックタイマー"> | <img src="docs/img/shot-ipad-13.png" width="340" alt="Dreamwave Radio 2.2 iPad 13インチ スタジオコンソールとWarm Noir背景"> |
 
 ---
 

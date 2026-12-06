@@ -54,6 +54,10 @@ Geen tikjes, geen hoorbare overgang. Je geluiden lopen gelijkmatig door zolang j
 
 De nachtmodus dimt de hele interface bijna tot zwart zodat niets verblindt in een donkere kamer. Alles speelt rechtstreeks op je apparaat, op zowel iPhone als iPad, zonder verbinding nodig.
 
+### 🖥️ Studioconsole voor iPhone Duo, iPad & Mac
+
+Op brede schermen opent Dreamwave Radio als een rustige Studioconsole met je geluidsbibliotheek naast de live mixer, albumhoes en directe slaaptimers van 15, 30, 45 en 60 minuten met één tik. Dynamische Warm Noir-achtergronden bewegen zachtjes mee met je mix terwijl de slaapkamer aangenaam donker blijft.
+
 ### 🔒 Geen account, geen netwerk, geen data
 
 Geen aanmelding, geen analyse, geen server, en de app vraagt nooit om je microfoon. Een foto die je als cover van een mix kiest, blijft op je apparaat. Zie het [Privacybeleid](privacy_policy.md).
@@ -66,6 +70,10 @@ Geen aanmelding, geen analyse, geen server, en de app vraagt nooit om je microfo
 |:--:|:--:|:--:|
 | <img src="docs/img/shot-01.png" width="240" alt="Val in slaap zoals jij wilt. Stel je eigen rustige mix samen."> | <img src="docs/img/shot-02.png" width="240" alt="Adem rustig. Ook met je ogen dicht."> | <img src="docs/img/shot-03.png" width="240" alt="Stille focus en zachte Powernaps."> |
 | <img src="docs/img/shot-04.png" width="240" alt="Vaagt de hele nacht lang zachtjes weg."> | <img src="docs/img/shot-05.png" width="240" alt="Word zachtjes wakker met rustige ochtendklanken."> | <img src="docs/img/shot-06.png" width="240" alt="Rustgevende geluiden. Geen account. Geen advertenties."> |
+
+| iPhone Duo Studioconsole | iPad 13" & Mac Studioconsole |
+|:--:|:--:|
+| <img src="docs/img/shot-iphone-duo.png" width="380" alt="Dreamwave Radio 2.2 Studioconsole op iPhone Duo met live mixer en snelle timers"> | <img src="docs/img/shot-ipad-13.png" width="340" alt="Dreamwave Radio 2.2 Studioconsole op iPad 13 inch met Warm Noir-achtergrond"> |
 
 ---
 

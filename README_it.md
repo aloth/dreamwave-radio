@@ -54,6 +54,10 @@ Nessun clic, nessuno stacco udibile. I tuoi suoni continuano uniformi per tutto 
 
 La modalità notte attenua tutta l'interfaccia quasi fino al nero così nulla abbaglia in una camera al buio. Tutto viene riprodotto direttamente sul tuo dispositivo, sia su iPhone che su iPad, senza bisogno di connessione.
 
+### 🖥️ Console Studio per iPhone Duo, iPad e Mac
+
+Sugli schermi ampi Dreamwave Radio si apre in una tranquilla Console Studio con la libreria dei suoni accanto al mixer dal vivo, la copertina attiva e timer rapidi da 15, 30, 45 e 60 minuti con un solo tocco. Gli sfondi Warm Noir cambiano dolcemente con il tuo mix mantenendo la stanza buia e confortevole.
+
 ### 🔒 Nessun account, nessuna rete, nessun dato
 
 Nessuna iscrizione, nessuna analisi, nessun server, e l'app non chiede mai il microfono. La foto che scegli come copertina di un mix resta sul tuo dispositivo. Vedi l'[Informativa sulla privacy](privacy_policy.md).
@@ -66,6 +70,10 @@ Nessuna iscrizione, nessuna analisi, nessun server, e l'app non chiede mai il mi
 |:--:|:--:|:--:|
 | <img src="docs/img/shot-01.png" width="240" alt="Addormentati come vuoi. Componi il tuo mix rilassante."> | <img src="docs/img/shot-02.png" width="240" alt="Respira lentamente. Anche ad occhi chiusi."> | <img src="docs/img/shot-03.png" width="240" alt="Concentrazione calma e Power Nap dolci."> |
 | <img src="docs/img/shot-04.png" width="240" alt="Sfuma dolcemente per tutta la notte."> | <img src="docs/img/shot-05.png" width="240" alt="Svegliati dolcemente con i suoni gentili dell'alba."> | <img src="docs/img/shot-06.png" width="240" alt="Suoni rilassanti. Nessun account. Nessuna pubblicità."> |
+
+| Console Studio su iPhone Duo | Console Studio su iPad 13" e Mac |
+|:--:|:--:|
+| <img src="docs/img/shot-iphone-duo.png" width="380" alt="Dreamwave Radio 2.2 Console Studio su iPhone Duo con mixer dal vivo e timer rapidi"> | <img src="docs/img/shot-ipad-13.png" width="340" alt="Dreamwave Radio 2.2 Console Studio su iPad 13 pollici con sfondo Warm Noir"> |
 
 ---
 
