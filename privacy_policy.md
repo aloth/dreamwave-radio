@@ -1,6 +1,6 @@
 # Privacy Policy for Dreamwave Radio
 
-**Effective Date:** December 2, 2026
+**Effective Date:** December 7, 2026
 
 Dreamwave Radio ("the App"), operated by Alexander Loth ("we," "us," or "our"), is designed so that there is nothing to collect. This Privacy Policy explains our practices regarding information when you use the App.
 
@@ -8,7 +8,7 @@ We comply with applicable privacy laws and regulations including the General Dat
 
 ## 1. Our Guiding Principle: We Collect Nothing
 
-Dreamwave Radio does not collect, store, track, transmit, or share any personal data. There is no account to create, no sign-in, no analytics SDK, and no advertising SDK. The App has no server component of any kind.
+Dreamwave Radio does not collect, store, track, transmit, or share any personal data. There is no account to create, no sign-in, no analytics SDK, and no advertising SDK. During normal use, everything stays on your device.
 
 ## 2. Information We Handle
 
@@ -17,14 +17,15 @@ Dreamwave Radio does not collect, store, track, transmit, or share any personal 
 The App stores your preferences on your device only:
 
 - Which sounds you have pinned to your mix and the volume level set for each sound
+- Any custom audio files you import (M4A, MP3, WAV, or AIFF) to play in your mixes
 - Sleep timer, wake-up alarm, night mode, breathing, and meditation settings
 - Your saved mixes, and any photo you choose as the cover of a mix
 
 This information never leaves your device. We have no access to it.
 
-### 2.2. Audio Playback
+### 2.2. Audio Playback and Imported Audio Files
 
-All audio plays directly on your device. No audio is streamed, downloaded, or requested from any server.
+All built-in audio and any custom audio files you import (M4A, MP3, WAV, or AIFF) stay 100% local in the App's sandboxed storage on your device and play directly on-device. When you choose an audio file, the system document picker grants access only to the file you select. Imported audio is never uploaded, streamed, shared, or sent to any server, and deleting an imported sound or uninstalling the App removes it from your device.
 
 ### 2.3. Photos You Choose as Mix Covers
 
@@ -42,7 +43,11 @@ The App does not request or access HealthKit, sleep tracking, or any other healt
 
 The App does not require an internet connection to function and does not make network requests during normal use.
 
-The only exceptions are App Store purchase verification through Apple's StoreKit framework and when you deliberately tap an external link in Settings or About, such as the Privacy Policy, Terms of Use, or the support email address. Those links open in Safari or Mail, at which point Apple's apps and the destination website apply their own terms. We receive nothing from this.
+The only exceptions are:
+
+- **App Store purchases and subscriptions:** Purchase verification and restoration are processed through Apple's StoreKit framework.
+- **Optional Organization Access:** If your employer or partner organization provides an access code and you choose to activate Organization Access in Settings, the App sends only the activation code, optional organization name, app identifier, and a random anonymous installation identifier to validate the code once. No personal identity, email address, audio files, or usage data are sent. Once activated, the grant is stored locally in your device Keychain (with optional iCloud Keychain sync across your own Apple devices) so the App continues working offline.
+- **External links you tap:** When you deliberately tap an external link in Settings or About, such as the Privacy Policy, Terms of Use, or the support email address, it opens in Safari or Mail, at which point Apple's apps and the destination website apply their own terms. We receive nothing from this.
 
 ## 4. Sharing of Your Information
 

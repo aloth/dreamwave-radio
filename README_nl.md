@@ -16,7 +16,7 @@
 
 [![Download in de App Store](https://img.shields.io/badge/Download_in_de-App_Store-0d96f6?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/id6790789119)
 
-**Gratis starten, optioneel Dreamwave Pro.** Begin gratis met 10 geselecteerde geluiden, 2-laags mixen, een slaaptimer van 60 minuten, Box-ademhaling en een Mediteren-sessie van 10 minuten. Upgrade naar Dreamwave Pro (maandelijks, jaarlijks met 7 dagen gratis proefperiode of eenmalig Levenslang) om alles te ontgrendelen. Dreamwave Radio vóór 2.1 gekocht? Alles wat je hebt gekocht blijft voor altijd zonder extra kosten van jou.
+**Gratis starten, optioneel Dreamwave Pro.** Begin gratis met 10 geselecteerde geluiden, 2-laags mixen, een slaaptimer van 60 minuten, Box-ademhaling en een Mediteren-sessie van 10 minuten. Upgrade naar Dreamwave Pro (maandelijks, jaarlijks met 7 dagen gratis proefperiode of eenmalig Levenslang) - of ontgrendel via optionele Organisatietoegang in Instellingen - om alles te openen, inclusief onbeperkt importeren van je eigen audiobestanden. Dreamwave Radio vóór 2.1 gekocht? Alles wat je hebt gekocht blijft voor altijd zonder extra kosten van jou, plus één gratis slot voor een eigen geluid.
 
 ---
 
@@ -25,6 +25,10 @@
 ### 🎚️ Jouw mix, jouw avond
 
 Geen vaste afspeellijst - een mengpaneel. Leg Regen op de tent over Verre donder, zet Haardvuur onder Nachttrein en regel elk niveau apart tot het klinkt als de kamer waarin je in slaap wilt vallen. Meng 2 lagen gratis, 3 als vroege koper of tot 6 lagen met Dreamwave Pro.
+
+### 🎼 Importeer je eigen audiobestanden (Pro)
+
+Breng persoonlijke M4A-, MP3-, WAV- of AIFF-audiobestanden naar Dreamwave en meng ze in elke eigen mix naast de geluiden in de app. Dreamwave Pro ontgrendelt onbeperkt eigen geluiden, en Early Adopters ontvangen één gratis slot voor een eigen geluid. Elk geïmporteerd bestand blijft 100% lokaal op je apparaat en wordt nooit geüpload.
 
 ### 🫧 Begeleid Ademen met haptisch ritme
 
@@ -58,9 +62,9 @@ De nachtmodus dimt de hele interface bijna tot zwart zodat niets verblindt in ee
 
 Op brede schermen opent Dreamwave Radio als een rustige Studioconsole met je geluidsbibliotheek naast de live mixer, albumhoes en directe slaaptimers van 15, 30, 45 en 60 minuten met één tik. Dynamische Warm Noir-achtergronden bewegen zachtjes mee met je mix terwijl de slaapkamer aangenaam donker blijft.
 
-### 🔒 Geen account, geen netwerk, geen data
+### 🔒 Geen account, geen tracking, lokaal op je apparaat
 
-Geen aanmelding, geen analyse, geen server, en de app vraagt nooit om je microfoon. Een foto die je als cover van een mix kiest, blijft op je apparaat. Zie het [Privacybeleid](privacy_policy.md).
+Geen aanmelding, geen analyse, geen advertenties, en de app vraagt nooit om je microfoon. Een foto die je als cover van een mix kiest en elk audiobestand dat je importeert blijven 100% lokaal op je apparaat. Optionele Organisatietoegang laat werkgevers en partnerorganisaties Dreamwave Pro ontgrendelen in Instellingen via een eenmalige codecontrole zonder persoonlijke identiteit. Zie het [Privacybeleid](privacy_policy.md).
 
 ---
 
@@ -94,11 +98,19 @@ Geen aanmelding, geen analyse, geen server, en de app vraagt nooit om je microfo
 
 **Wat is gratis en wat zit er in Dreamwave Pro?**
 
-Dreamwave Radio is gratis te starten met 10 geselecteerde geluiden, 2-laags mixen, 2 bewaarde mixen, een slaaptimer tot 60 minuten, Box-ademhaling en een Mediteren-sessie van 10 minuten. Optioneel Dreamwave Pro (maandelijks, jaarlijks met 7 dagen gratis proefperiode of eenmalig Levenslang) ontgrendelt alle 34 geluiden, tot 6 lagen, 24 bewaarde mixen, alle vier de Ademen-protocollen met haptisch ritme, volledig Mediteren en Powernap, Wekker, een 8-uurs Lang uitfaden-timer en beginschermwidgets.
+Dreamwave Radio is gratis te starten met 10 geselecteerde geluiden, 2-laags mixen, 2 bewaarde mixen, een slaaptimer tot 60 minuten, Box-ademhaling en een Mediteren-sessie van 10 minuten. Optioneel Dreamwave Pro (maandelijks, jaarlijks met 7 dagen gratis proefperiode of eenmalig Levenslang) ontgrendelt alle 34 geluiden, onbeperkt importeren van eigen audiobestanden (M4A, MP3, WAV, AIFF), tot 6 lagen, 24 bewaarde mixen, alle vier de Ademen-protocollen met haptisch ritme, volledig Mediteren en Powernap, Wekker, een 8-uurs Lang uitfaden-timer en beginschermwidgets. Werkgevers en partnerorganisaties kunnen ook optionele Organisatietoegang in Instellingen aanbieden.
 
 **Ik heb Dreamwave Radio vóór 2.1 gekocht - behoud ik alles?**
 
-Ja. Alles wat je vóór 2.1 hebt gekocht blijft voor altijd zonder extra kosten van jou: alle 34 geluiden, de 3-laags mixer, tot 8 bewaarde mixen met covers, de 120-minuten slaaptimer en Siri-opdrachten. Je kunt de nieuwe 2.1 Pro-functies ook op elk moment ontgrendelen via Instellingen.
+Ja. Alles wat je vóór 2.1 hebt gekocht blijft voor altijd zonder extra kosten van jou: alle 34 geluiden, de 3-laags mixer, tot 8 bewaarde mixen met covers, de 120-minuten slaaptimer en Siri-opdrachten, plus één gratis slot voor een eigen geluid als bedankje. Je kunt alle Pro-functies ook op elk moment ontgrendelen via Instellingen.
+
+**Kan ik mijn eigen audiobestanden importeren?**
+
+Ja. Met Dreamwave Pro kun je persoonlijke M4A-, MP3-, WAV- of AIFF-audiobestanden naar Dreamwave brengen en ze in elke eigen mix naast de geluiden van de app mengen. Early Adopters ontvangen één gratis slot voor een eigen geluid. Elk geïmporteerd bestand blijft 100% lokaal op je apparaat en wordt nooit geüpload.
+
+**Hoe werkt Organisatietoegang?**
+
+Als je werkgever of een partnerorganisatie Dreamwave Radio aanbiedt, open je Instellingen en voer je de ontvangen toegangscode in om Dreamwave Pro te ontgrendelen. De activering controleert de code eenmalig zonder account of persoonlijke identiteit, en daarna werkt de app gewoon offline verder.
 
 **Waarom heet de app Dreamwave op mijn beginscherm?**
 

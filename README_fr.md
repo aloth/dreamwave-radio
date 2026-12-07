@@ -16,7 +16,7 @@
 
 [![Télécharger dans l'App Store](https://img.shields.io/badge/Télécharger_dans_l-App_Store-0d96f6?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/id6790789119)
 
-**Gratuit pour commencer, Dreamwave Pro en option.** Commencez gratuitement avec 10 sons sélectionnés, le mixage 2 pistes, une minuterie de sommeil de 60 minutes, la Respiration carrée et une séance de Méditer de 10 minutes. Passez à Dreamwave Pro (mensuel, annuel avec essai gratuit de 7 jours ou achat unique À vie) pour tout débloquer. Vous avez acheté Dreamwave Radio avant la 2.1 ? Tout ce que vous avez acheté reste à vous pour toujours, sans frais supplémentaires.
+**Gratuit pour commencer, Dreamwave Pro en option.** Commencez gratuitement avec 10 sons sélectionnés, le mixage 2 pistes, une minuterie de sommeil de 60 minutes, la Respiration carrée et une séance de Méditer de 10 minutes. Passez à Dreamwave Pro (mensuel, annuel avec essai gratuit de 7 jours ou achat unique À vie) - ou débloquez l'accès via l'Accès organisation en option dans Réglages - pour tout ouvrir, y compris l'import illimité de vos propres fichiers audio. Vous avez acheté Dreamwave Radio avant la 2.1 ? Tout ce que vous avez acheté reste à vous pour toujours, sans frais supplémentaires, plus un emplacement gratuit pour un son personnalisé.
 
 ---
 
@@ -25,6 +25,10 @@
 ### 🎚️ Votre mix, votre soirée
 
 Pas une playlist figée - une table de mixage. Posez Pluie sur la tente sur Orage lointain, glissez Cheminée sous Train de nuit et réglez chaque niveau séparément jusqu'à retrouver la pièce dans laquelle vous avez envie de vous endormir. Mixez 2 pistes gratuitement, 3 si vous avez acheté avant la 2.1, ou jusqu'à 6 pistes avec Dreamwave Pro.
+
+### 🎼 Importez vos propres fichiers audio (Pro)
+
+Ajoutez vos fichiers audio personnels M4A, MP3, WAV ou AIFF dans Dreamwave et mêlez-les à n'importe quel mix personnalisé aux côtés des sons de l'app. Dreamwave Pro débloque un nombre illimité de sons personnalisés, et les Early Adopters bénéficient d'un emplacement gratuit pour un son personnalisé. Chaque fichier importé reste 100 % local sur votre appareil et n'est jamais téléversé.
 
 ### 🫧 Respirer guidé avec rythme haptique
 
@@ -58,9 +62,9 @@ Le mode nuit assombrit toute l'interface presque jusqu'au noir pour que rien n'�
 
 Sur grand écran, Dreamwave Radio s'ouvre en Console Studio apaisante avec votre bibliothèque de sons à côté du mixeur en direct, de la pochette en cours et de minuteurs rapides en un geste de 15, 30, 45 et 60 minutes. Les fonds Warm Noir s'adaptent en douceur à votre ambiance tout en préservant l'obscurité de la chambre.
 
-### 🔒 Aucun compte, aucun réseau, aucune donnée
+### 🔒 Aucun compte, aucun suivi, priorité au local
 
-Aucune inscription, aucune analyse, aucun serveur, et l'app ne demande jamais votre micro. Une photo choisie comme pochette d'un mix reste sur votre appareil. Voir la [Politique de confidentialité](privacy_policy.md).
+Aucune inscription, aucune analyse, aucune publicité, et l'app ne demande jamais votre micro. Une photo choisie comme pochette d'un mix et chaque fichier audio importé restent 100 % locaux sur votre appareil. L'Accès organisation en option permet aux employeurs et organisations partenaires de débloquer Dreamwave Pro dans Réglages grâce à une vérification unique du code sans identité personnelle. Voir la [Politique de confidentialité](privacy_policy.md).
 
 ---
 
@@ -94,11 +98,19 @@ Aucune inscription, aucune analyse, aucun serveur, et l'app ne demande jamais vo
 
 **Qu'est-ce qui est gratuit et qu'inclut Dreamwave Pro ?**
 
-Dreamwave Radio est gratuit pour commencer avec 10 sons sélectionnés, le mixage 2 pistes, 2 mix enregistrés, une minuterie de sommeil jusqu'à 60 minutes, la Respiration carrée et une séance de Méditer de 10 minutes. Dreamwave Pro en option (mensuel, annuel avec essai gratuit de 7 jours ou achat unique À vie) débloque les 34 sons, jusqu'à 6 pistes, 24 mix enregistrés, les quatre protocoles de Respirer avec rythme haptique, Méditer et Sieste complets, le Réveil, une minuterie de 8 heures avec Fondu prolongé et les widgets d'écran d'accueil.
+Dreamwave Radio est gratuit pour commencer avec 10 sons sélectionnés, le mixage 2 pistes, 2 mix enregistrés, une minuterie de sommeil jusqu'à 60 minutes, la Respiration carrée et une séance de Méditer de 10 minutes. Dreamwave Pro en option (mensuel, annuel avec essai gratuit de 7 jours ou achat unique À vie) débloque les 34 sons, l'import illimité de fichiers audio personnels (M4A, MP3, WAV, AIFF), jusqu'à 6 pistes, 24 mix enregistrés, les quatre protocoles de Respirer avec rythme haptique, Méditer et Sieste complets, le Réveil, une minuterie de 8 heures avec Fondu prolongé et les widgets d'écran d'accueil. Les employeurs et organisations partenaires peuvent également proposer un Accès organisation en option dans Réglages.
 
 **J'ai acheté Dreamwave Radio avant la 2.1 - est-ce que je garde tout ?**
 
-Oui. Tout ce que vous avez acheté avant la 2.1 reste à vous pour toujours, sans frais supplémentaires : les 34 sons, le mixeur 3 pistes, jusqu'à 8 mix enregistrés avec pochettes, la minuterie de 120 minutes et les raccourcis Siri. Vous pouvez aussi débloquer les nouvelles fonctions Pro de la 2.1 à tout moment depuis les Réglages.
+Oui. Tout ce que vous avez acheté avant la 2.1 reste à vous pour toujours, sans frais supplémentaires : les 34 sons, le mixeur 3 pistes, jusqu'à 8 mix enregistrés avec pochettes, la minuterie de 120 minutes et les raccourcis Siri, plus un emplacement gratuit pour un son personnalisé en remerciement. Vous pouvez aussi débloquer toutes les fonctions Pro à tout moment depuis les Réglages.
+
+**Puis-je importer mes propres fichiers audio ?**
+
+Oui. Avec Dreamwave Pro, vous pouvez importer vos fichiers audio personnels M4A, MP3, WAV ou AIFF dans Dreamwave et les mêler à n'importe quel mix personnalisé aux côtés des sons de l'app. Les Early Adopters bénéficient d'un emplacement gratuit pour un son personnalisé. Chaque fichier importé reste 100 % local sur votre appareil et n'est jamais envoyé ailleurs.
+
+**Comment fonctionne l'Accès organisation ?**
+
+Si votre employeur ou une organisation partenaire propose Dreamwave Radio, ouvrez Réglages et saisissez le code d'accès fourni pour débloquer Dreamwave Pro. L'activation vérifie le code une seule fois sans compte ni identité personnelle, puis l'app continue de fonctionner hors ligne.
 
 **Pourquoi l'app s'appelle-t-elle Dreamwave sur mon écran d'accueil ?**
 

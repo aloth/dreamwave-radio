@@ -16,7 +16,7 @@
 
 [![Baixar na App Store](https://img.shields.io/badge/Baixar_na-App_Store-0d96f6?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/id6790789119)
 
-**Grátis para começar, Dreamwave Pro opcional.** Comece grátis com 10 sons selecionados, mixagem em 2 camadas, timer de sono de 60 minutos, Respiração quadrada e uma sessão de Meditação de 10 minutos. Faça upgrade para o Dreamwave Pro (Mensal, Anual com 7 dias de teste grátis ou Vitalício em compra única) para desbloquear tudo. Comprou o Dreamwave Radio antes da 2.1? Tudo o que você comprou continua sendo seu para sempre, sem custo adicional.
+**Grátis para começar, Dreamwave Pro opcional.** Comece grátis com 10 sons selecionados, mixagem em 2 camadas, timer de sono de 60 minutos, Respiração quadrada e uma sessão de Meditação de 10 minutos. Faça upgrade para o Dreamwave Pro (Mensal, Anual com 7 dias de teste grátis ou Vitalício em compra única) - ou desbloqueie pelo Acesso para organizações opcional nos Ajustes - para liberar tudo, incluindo a importação ilimitada de seus próprios arquivos de áudio. Comprou o Dreamwave Radio antes da 2.1? Tudo o que você comprou continua sendo seu para sempre, sem custo adicional, além de um espaço gratuito para um som personalizado.
 
 ---
 
@@ -25,6 +25,10 @@
 ### 🎚️ Seu mix, sua noite
 
 Não é uma playlist fixa - é uma mesa de mixagem. Coloque chuva na barraca sobre trovão distante, ponha uma lareira embaixo de um trem noturno e ajuste cada nível de forma independente até soar como o quarto onde você quer adormecer. Misture 2 camadas grátis, 3 para quem comprou antes ou até 6 camadas com o Dreamwave Pro.
+
+### 🎼 Importe seus próprios arquivos de áudio (Pro)
+
+Traga arquivos pessoais em M4A, MP3, WAV ou AIFF para o Dreamwave e misture-os em qualquer mix personalizado ao lado dos sons do app. O Dreamwave Pro libera sons personalizados ilimitados, e Early Adopters recebem um espaço gratuito para um som personalizado. Cada arquivo importado permanece 100% local no seu aparelho e nunca é enviado para fora.
 
 ### 🫧 Respiração guiada com ritmo háptico
 
@@ -58,9 +62,9 @@ O modo noturno escurece toda a interface quase até o preto para nada ofuscar em
 
 Em telas amplas, o Dreamwave Radio abre um calmo Console de Estúdio com sua biblioteca de sons ao lado do mixer ao vivo, arte da mistura atual e temporizadores rápidos em um toque de 15, 30, 45 e 60 minutos. Fundos dinâmicos Warm Noir acompanham sua mistura suavemente mantendo o quarto escuro e sem brilho incômodo.
 
-### 🔒 Sem conta, sem rede, sem dados
+### 🔒 Sem conta, sem rastreamento, tudo no aparelho
 
-Sem cadastro, sem análise, sem servidor, e o app nunca pede acesso ao microfone. A foto que você escolhe como capa de um mix fica no seu aparelho. Veja a [Política de Privacidade](privacy_policy.md).
+Sem cadastro, sem análise, sem anúncios, e o app nunca pede acesso ao microfone. A foto que você escolhe como capa de um mix e cada arquivo de áudio importado ficam 100% locais no seu aparelho. O Acesso para organizações opcional permite que empresas e organizações parceiras desbloqueiem o Dreamwave Pro nos Ajustes com uma verificação única de código, sem identidade pessoal. Veja a [Política de Privacidade](privacy_policy.md).
 
 ---
 
@@ -94,11 +98,19 @@ Sem cadastro, sem análise, sem servidor, e o app nunca pede acesso ao microfone
 
 **O que é grátis e o que está no Dreamwave Pro?**
 
-O Dreamwave Radio é grátis para começar com 10 sons selecionados, mixagem em 2 camadas, 2 mixes salvos, timer de sono de até 60 minutos, Respiração quadrada e uma sessão de Meditação de 10 minutos. O Dreamwave Pro opcional (Mensal, Anual com 7 dias de teste grátis ou Vitalício em compra única) desbloqueia todos os 34 sons, até 6 camadas, 24 mixes salvos, todos os quatro protocolos de Respirar com ritmo háptico, Meditar e Power Nap completos, Despertador, timer de 8 horas com Desvanecimento longo e widgets na Tela de Início.
+O Dreamwave Radio é grátis para começar com 10 sons selecionados, mixagem em 2 camadas, 2 mixes salvos, timer de sono de até 60 minutos, Respiração quadrada e uma sessão de Meditação de 10 minutos. O Dreamwave Pro opcional (Mensal, Anual com 7 dias de teste grátis ou Vitalício em compra única) desbloqueia todos os 34 sons, importação ilimitada de arquivos de áudio pessoais (M4A, MP3, WAV, AIFF), até 6 camadas, 24 mixes salvos, todos os quatro protocolos de Respirar com ritmo háptico, Meditar e Power Nap completos, Despertador, timer de 8 horas com Desvanecimento longo e widgets na Tela de Início. Empresas e organizações parceiras também podem oferecer Acesso para organizações opcional nos Ajustes.
 
 **Comprei o Dreamwave Radio antes da 2.1 - eu mantenho tudo?**
 
-Sim. Tudo o que você comprou antes da 2.1 continua sendo seu para sempre, sem custo adicional: todos os 34 sons, o mixer de 3 camadas, até 8 mixes salvos com capas, o timer de sono de 120 minutos e os Atalhos da Siri. Você também pode desbloquear os novos recursos Pro da 2.1 quando quiser nos Ajustes.
+Sim. Tudo o que você comprou antes da 2.1 continua sendo seu para sempre, sem custo adicional: todos os 34 sons, o mixer de 3 camadas, até 8 mixes salvos com capas, o timer de sono de 120 minutos e os Atalhos da Siri, mais um espaço gratuito para um som personalizado como agradecimento. Você também pode desbloquear todos os recursos Pro quando quiser nos Ajustes.
+
+**Posso importar meus próprios arquivos de áudio?**
+
+Sim. Com o Dreamwave Pro você pode trazer arquivos pessoais em M4A, MP3, WAV ou AIFF para o Dreamwave e misturá-los em qualquer mix personalizado ao lado dos sons do app. Early Adopters recebem um espaço gratuito para um som personalizado. Cada arquivo importado fica 100% local no seu aparelho e nunca é enviado para nenhum servidor.
+
+**Como funciona o Acesso para organizações?**
+
+Se a sua empresa ou uma organização parceira oferece o Dreamwave Radio, abra os Ajustes e insira o código de acesso fornecido para desbloquear o Dreamwave Pro. A ativação valida o código uma única vez sem conta nem identidade pessoal, e o app continua funcionando offline depois.
 
 **Por que o app se chama Dreamwave na minha Tela de Início?**
 

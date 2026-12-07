@@ -16,7 +16,7 @@
 
 [![Scarica su App Store](https://img.shields.io/badge/Scarica_su-App_Store-0d96f6?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/id6790789119)
 
-**Gratis per iniziare, Dreamwave Pro opzionale.** Inizia gratis con 10 suoni selezionati, mix a 2 tracce, timer di spegnimento da 60 minuti, Respirazione quadrata e una sessione di Medita da 10 minuti. Passa a Dreamwave Pro (mensile, annuale con prova gratuita di 7 giorni o acquisto singolo A vita) per sbloccare tutto. Hai acquistato Dreamwave Radio prima della 2.1? Tutto ciò che hai acquistato resta tuo per sempre senza costi aggiuntivi.
+**Gratis per iniziare, Dreamwave Pro opzionale.** Inizia gratis con 10 suoni selezionati, mix a 2 tracce, timer di spegnimento da 60 minuti, Respirazione quadrata e una sessione di Medita da 10 minuti. Passa a Dreamwave Pro (mensile, annuale con prova gratuita di 7 giorni o acquisto singolo A vita) - oppure sbloccalo tramite l'Accesso organizzazione opzionale nelle Impostazioni - per aprire tutto, inclusa l'importazione illimitata dei tuoi file audio personali. Hai acquistato Dreamwave Radio prima della 2.1? Tutto ciò che hai acquistato resta tuo per sempre senza costi aggiuntivi, più uno slot gratuito per un suono personalizzato.
 
 ---
 
@@ -25,6 +25,10 @@
 ### 🎚️ Il tuo mix, la tua sera
 
 Non una playlist fissa - un banco di missaggio. Metti Pioggia sulla tenda sopra Tuono lontano, affianca Camino sotto Treno notturno e regola ogni livello separatamente finché non suona come la stanza in cui vuoi addormentarti. Mixa 2 tracce gratis, 3 se hai acquistato prima della 2.1 o fino a 6 tracce con Dreamwave Pro.
+
+### 🎼 Importa i tuoi file audio (Pro)
+
+Porta i tuoi file audio personali M4A, MP3, WAV o AIFF in Dreamwave e combinali in qualsiasi mix personalizzato accanto ai suoni dell'app. Dreamwave Pro sblocca suoni personalizzati illimitati e gli Early Adopter ricevono uno slot gratuito per un suono personalizzato. Ogni file importato resta al 100% locale sul tuo dispositivo e non viene mai caricato online.
 
 ### 🫧 Respira guidato con ritmo aptico
 
@@ -58,9 +62,9 @@ La modalità notte attenua tutta l'interfaccia quasi fino al nero così nulla ab
 
 Sugli schermi ampi Dreamwave Radio si apre in una tranquilla Console Studio con la libreria dei suoni accanto al mixer dal vivo, la copertina attiva e timer rapidi da 15, 30, 45 e 60 minuti con un solo tocco. Gli sfondi Warm Noir cambiano dolcemente con il tuo mix mantenendo la stanza buia e confortevole.
 
-### 🔒 Nessun account, nessuna rete, nessun dato
+### 🔒 Nessun account, nessun tracciamento, tutto sul dispositivo
 
-Nessuna iscrizione, nessuna analisi, nessun server, e l'app non chiede mai il microfono. La foto che scegli come copertina di un mix resta sul tuo dispositivo. Vedi l'[Informativa sulla privacy](privacy_policy.md).
+Nessuna iscrizione, nessuna analisi, nessuna pubblicità, e l'app non chiede mai il microfono. La foto che scegli come copertina di un mix e ogni file audio che importi restano al 100% locali sul tuo dispositivo. L'Accesso organizzazione opzionale permette ad aziende e organizzazioni partner di sbloccare Dreamwave Pro dalle Impostazioni con una singola verifica del codice e senza identità personale. Vedi l'[Informativa sulla privacy](privacy_policy.md).
 
 ---
 
@@ -94,11 +98,19 @@ Nessuna iscrizione, nessuna analisi, nessun server, e l'app non chiede mai il mi
 
 **Cosa è gratis e cosa è incluso in Dreamwave Pro?**
 
-Dreamwave Radio è gratis per iniziare con 10 suoni selezionati, mix a 2 tracce, 2 mix salvati, un timer di spegnimento fino a 60 minuti, Respirazione quadrata e una sessione di Medita da 10 minuti. Dreamwave Pro opzionale (mensile, annuale con prova gratuita di 7 giorni o acquisto singolo A vita) sblocca tutti i 34 suoni, fino a 6 tracce, 24 mix salvati, tutti e quattro i protocolli di Respira con ritmo aptico, Medita e Power Nap completi, Sveglia, timer da 8 ore con Sfumatura lunga e widget sulla schermata Home.
+Dreamwave Radio è gratis per iniziare con 10 suoni selezionati, mix a 2 tracce, 2 mix salvati, un timer di spegnimento fino a 60 minuti, Respirazione quadrata e una sessione di Medita da 10 minuti. Dreamwave Pro opzionale (mensile, annuale con prova gratuita di 7 giorni o acquisto singolo A vita) sblocca tutti i 34 suoni, l'importazione illimitata di file audio personali (M4A, MP3, WAV, AIFF), fino a 6 tracce, 24 mix salvati, tutti e quattro i protocolli di Respira con ritmo aptico, Medita e Power Nap completi, Sveglia, timer da 8 ore con Sfumatura lunga e widget sulla schermata Home. Aziende e organizzazioni partner possono inoltre offrire l'Accesso organizzazione opzionale nelle Impostazioni.
 
 **Ho acquistato Dreamwave Radio prima della 2.1 - mantengo tutto?**
 
-Sì. Tutto ciò che hai acquistato prima della 2.1 resta tuo per sempre senza costi aggiuntivi: tutti i 34 suoni, il mixer a 3 tracce, fino a 8 mix salvati con copertine, il timer di spegnimento da 120 minuti e i comandi rapidi Siri. Puoi anche sbloccare le nuove funzioni Pro della 2.1 in qualsiasi momento dalle Impostazioni.
+Sì. Tutto ciò che hai acquistato prima della 2.1 resta tuo per sempre senza costi aggiuntivi: tutti i 34 suoni, il mixer a 3 tracce, fino a 8 mix salvati con copertine, il timer di spegnimento da 120 minuti e i comandi rapidi Siri, più uno slot gratuito per un suono personalizzato come ringraziamento. Puoi anche sbloccare tutte le funzioni Pro in qualsiasi momento dalle Impostazioni.
+
+**Posso importare i miei file audio?**
+
+Sì. Con Dreamwave Pro puoi portare file audio personali M4A, MP3, WAV o AIFF in Dreamwave e combinarli in qualsiasi mix personalizzato accanto ai suoni dell'app. Gli Early Adopter ricevono uno slot gratuito per un suono personalizzato. Ogni file importato rimane al 100% locale sul tuo dispositivo e non viene mai caricato.
+
+**Come funziona l'Accesso organizzazione?**
+
+Se il tuo datore di lavoro o un'organizzazione partner offre Dreamwave Radio, apri Impostazioni e inserisci il codice di accesso ricevuto per sbloccare Dreamwave Pro. L'attivazione verifica il codice una sola volta senza account né identità personale, e in seguito l'app continua a funzionare offline.
 
 **Perché sulla schermata Home l'app si chiama Dreamwave?**
 

@@ -16,7 +16,7 @@
 
 [![Download on the App Store](https://img.shields.io/badge/Download_on_the-App_Store-0d96f6?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/id6790789119)
 
-**Free to start, optional Dreamwave Pro.** Start free with 10 curated sounds, 2-layer mixing, a 60-minute sleep timer, Box Breathing, and a 10-minute Meditation session. Upgrade to Dreamwave Pro (Monthly, Annual with a 7-day free trial, or one-time Lifetime) to unlock everything. Purchased Dreamwave Radio before 2.1? Everything you bought stays yours forever at no extra cost.
+**Free to start, optional Dreamwave Pro.** Start free with 10 curated sounds, 2-layer mixing, a 60-minute sleep timer, Box Breathing, and a 10-minute Meditation session. Upgrade to Dreamwave Pro (Monthly, Annual with a 7-day free trial, or one-time Lifetime) - or unlock via optional Organization Access in Settings - to open everything, including unlimited personal audio file imports. Purchased Dreamwave Radio before 2.1? Everything you bought stays yours forever at no extra cost, plus one complimentary custom sound slot.
 
 ---
 
@@ -25,6 +25,10 @@
 ### 🎚️ Your mix, your evening
 
 Not a fixed playlist - a mixing desk. Layer rain on a tent over distant thunder, put a fireplace under a night train, and set each level independently until it sounds like the room you want to fall asleep in. Mix 2 layers free, 3 as an early buyer, or up to 6 layers with Dreamwave Pro.
+
+### 🎼 Import your own audio files (Pro)
+
+Bring personal M4A, MP3, WAV, or AIFF audio into Dreamwave and blend it into any custom mix alongside built-in sounds. Dreamwave Pro unlocks unlimited custom sounds, and Early Adopters receive one complimentary custom sound slot. Every imported file stays 100% local on your device and is never uploaded.
 
 ### 🫧 Guided Breathe with haptic pacing
 
@@ -58,9 +62,9 @@ Night mode dims the whole interface to near black so nothing glares in a dark ro
 
 On wide displays, Dreamwave Radio opens into a calm Studio Console with your sound library beside a live mixer, Now Playing artwork, and one-tap 15, 30, 45, and 60-minute quick sleep timers. Dynamic Warm Noir backdrops shift softly with your active mix while keeping the room dark and glare-free.
 
-### 🔒 No account, no network, no data
+### 🔒 No account, no tracking, on-device first
 
-There is no sign-up, no analytics, and no server, and the app never asks for your microphone. A photo you pick as a mix cover stays on your device. See the [Privacy Policy](privacy_policy.md).
+There is no sign-up, no analytics, and no ads, and the app never asks for your microphone. Any photo you pick as a mix cover and every audio file you import stay 100% local on your device. Optional Organization Access lets employers and partner organizations unlock Dreamwave Pro in Settings with a one-time code check and no personal identity. See the [Privacy Policy](privacy_policy.md).
 
 ---
 
@@ -94,11 +98,19 @@ There is no sign-up, no analytics, and no server, and the app never asks for you
 
 **What is free and what is in Dreamwave Pro?**
 
-Dreamwave Radio is free to start with 10 curated sounds, 2-layer mixing, 2 saved mixes, a sleep timer up to 60 minutes, Box Breathing, and a 10-minute Meditation session. Optional Dreamwave Pro (Monthly, Annual with a 7-day free trial, or one-time Lifetime) unlocks all 34 sounds, up to 6 layers, 24 saved mixes, all four Breathe protocols with haptic pacing, full Meditate and Power Nap, Wake-up Alarm, an 8-hour Extended Fade timer, and Home Screen widgets.
+Dreamwave Radio is free to start with 10 curated sounds, 2-layer mixing, 2 saved mixes, a sleep timer up to 60 minutes, Box Breathing, and a 10-minute Meditation session. Optional Dreamwave Pro (Monthly, Annual with a 7-day free trial, or one-time Lifetime) unlocks all 34 sounds, unlimited custom audio file imports (M4A, MP3, WAV, AIFF), up to 6 layers, 24 saved mixes, all four Breathe protocols with haptic pacing, full Meditate and Power Nap, Wake-up Alarm, an 8-hour Extended Fade timer, and Home Screen widgets. Employers and partner organizations can also provide optional Organization Access in Settings.
 
 **I bought Dreamwave Radio before 2.1 - do I keep everything?**
 
-Yes. Everything you purchased before 2.1 stays yours forever at no extra cost: all 34 sounds, the 3-layer mixer, up to 8 saved mixes with covers, the 120-minute sleep timer, and Siri Shortcuts. You can also unlock the new 2.1 Pro features anytime from Settings.
+Yes. Everything you purchased before 2.1 stays yours forever at no extra cost: all 34 sounds, the 3-layer mixer, up to 8 saved mixes with covers, the 120-minute sleep timer, and Siri Shortcuts, plus one complimentary custom sound slot as a thank-you. You can also unlock the full Pro features anytime from Settings.
+
+**Can I import my own audio files?**
+
+Yes. With Dreamwave Pro you can bring personal M4A, MP3, WAV, or AIFF audio files into Dreamwave and blend them into any custom mix alongside built-in sounds. Early Adopters receive one complimentary custom sound slot. Every imported file stays 100% local on your device and is never uploaded.
+
+**How does Organization Access work?**
+
+If your employer or a partner organization provides Dreamwave Radio, open Settings and enter their access code to unlock Dreamwave Pro. Activation checks the code once without an account or personal identity, and the app keeps working offline afterward.
 
 **Why is the app called Dreamwave on my home screen?**
 

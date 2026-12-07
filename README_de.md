@@ -16,7 +16,7 @@
 
 [![Laden im App Store](https://img.shields.io/badge/Laden_im-App_Store-0d96f6?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/id6790789119)
 
-**Kostenlos starten, optionales Dreamwave Pro.** Starte kostenlos mit 10 ausgewählten Klängen, 2-Spuren-Mixer, 60-Minuten-Einschlaf-Timer, Box-Atmung und einer 10-Minuten-Meditation. Mit Dreamwave Pro (Monatsabo, Jahresabo mit 7 Tagen kostenlosem Test oder einmaligem Lifetime-Kauf) schaltest du alles frei. Dreamwave Radio vor Version 2.1 gekauft? Alles, was du gekauft hast, bleibt für dich dauerhaft und ohne Zusatzkosten erhalten.
+**Kostenlos starten, optionales Dreamwave Pro.** Starte kostenlos mit 10 ausgewählten Klängen, 2-Spuren-Mixer, 60-Minuten-Einschlaf-Timer, Box-Atmung und einer 10-Minuten-Meditation. Mit Dreamwave Pro (Monatsabo, Jahresabo mit 7 Tagen kostenlosem Test oder einmaligem Lifetime-Kauf) - oder über den optionalen Organisationszugang in den Einstellungen - schaltest du alles frei, einschließlich unbegrenztem Import eigener Audiodateien. Dreamwave Radio vor Version 2.1 gekauft? Alles, was du gekauft hast, bleibt für dich dauerhaft und ohne Zusatzkosten erhalten, plus ein kostenloser Slot für einen eigenen Klang.
 
 ---
 
@@ -25,6 +25,10 @@
 ### 🎚️ Dein Mix, dein Abend
 
 Keine feste Playlist - ein Mischpult. Leg Regen aufs Zelt über fernes Gewitter, setz ein Kaminfeuer unter einen Nachtzug und regle jede Ebene einzeln, bis es nach dem Raum klingt, in dem du wirklich einschlafen willst. Mische 2 Spuren kostenlos, 3 als Early Adopter oder bis zu 6 Spuren mit Dreamwave Pro.
+
+### 🎼 Eigene Audiodateien importieren (Pro)
+
+Hol persönliche M4A-, MP3-, WAV- oder AIFF-Audiodateien in Dreamwave und mische sie in jeden eigenen Mix zusammen mit den enthaltenen Klängen. Dreamwave Pro schaltet unbegrenzt eigene Klänge frei, und Early Adopter erhalten einen kostenlosen Slot für einen eigenen Klang. Jede importierte Datei bleibt zu 100 % lokal auf deinem Gerät und wird nie hochgeladen.
 
 ### 🫧 Geführtes Atmen mit Haptik-Takt
 
@@ -58,9 +62,9 @@ Der Nachtmodus dimmt die gesamte Oberfläche fast auf Schwarz, damit im dunklen 
 
 Auf großen Displays öffnet sich Dreamwave Radio als ruhige Studio-Konsole mit deiner Klangbibliothek neben dem Live-Mixer, Now-Playing-Cover und direkten Schnell-Timern für 15, 30, 45 und 60 Minuten. Dynamische Warm-Noir-Hintergründe passen sich sanft deinem Mix an und bleiben dabei angenehm dunkel für das Schlafzimmer.
 
-### 🔒 Kein Konto, kein Netz, keine Daten
+### 🔒 Kein Konto, kein Tracking, lokal auf deinem Gerät
 
-Keine Anmeldung, keine Analyse, kein Server, und die App fragt nie nach deinem Mikrofon. Ein Foto, das du als Cover eines Mixes wählst, bleibt auf deinem Gerät. Siehe die [Datenschutzerklärung](privacy_policy.md).
+Keine Anmeldung, keine Analyse, keine Werbung, und die App fragt nie nach deinem Mikrofon. Ein Foto, das du als Cover eines Mixes wählst, und jede importierte Audiodatei bleiben zu 100 % lokal auf deinem Gerät. Der optionale Organisationszugang ermöglicht Arbeitgebern und Partnerorganisationen die Freischaltung von Dreamwave Pro in den Einstellungen per einmaliger Codeprüfung ohne persönliche Identität. Siehe die [Datenschutzerklärung](privacy_policy.md).
 
 ---
 
@@ -94,11 +98,19 @@ Keine Anmeldung, keine Analyse, kein Server, und die App fragt nie nach deinem M
 
 **Was ist kostenlos und was steckt in Dreamwave Pro?**
 
-Dreamwave Radio startet kostenlos mit 10 ausgewählten Klängen, 2-Spuren-Mixer, 2 gespeicherten Mixen, einem Einschlaf-Timer bis 60 Minuten, Box-Atmung und einer 10-Minuten-Meditation. Optionales Dreamwave Pro (Monatsabo, Jahresabo mit 7 Tagen kostenlosem Test oder einmaliger Lifetime-Kauf) schaltet alle 34 Klänge, bis zu 6 Klangspuren, 24 gespeicherte Mixe, alle vier Atemübungen mit Haptik-Takt, Meditation und Power Nap im vollen Umfang, den Wecker, den 8-Stunden-Timer mit langem Ausblenden und Home-Screen-Widgets frei.
+Dreamwave Radio startet kostenlos mit 10 ausgewählten Klängen, 2-Spuren-Mixer, 2 gespeicherten Mixen, einem Einschlaf-Timer bis 60 Minuten, Box-Atmung und einer 10-Minuten-Meditation. Optionales Dreamwave Pro (Monatsabo, Jahresabo mit 7 Tagen kostenlosem Test oder einmaliger Lifetime-Kauf) schaltet alle 34 Klänge, unbegrenzten Import eigener Audiodateien (M4A, MP3, WAV, AIFF), bis zu 6 Klangspuren, 24 gespeicherte Mixe, alle vier Atemübungen mit Haptik-Takt, Meditation und Power Nap im vollen Umfang, den Wecker, den 8-Stunden-Timer mit langem Ausblenden und Home-Screen-Widgets frei. Arbeitgeber und Partnerorganisationen können außerdem optional einen Organisationszugang in den Einstellungen bereitstellen.
 
 **Ich habe Dreamwave Radio vor 2.1 gekauft - behalte ich alles?**
 
-Ja. Alles, was du vor 2.1 gekauft hast, bleibt für immer und ohne Zusatzkosten deins: alle 34 Klänge, der 3-Spuren-Mixer, bis zu 8 gespeicherte Mixe mit Covern, der 120-Minuten-Einschlaf-Timer und Siri-Kurzbefehle. Die neuen 2.1-Pro-Funktionen kannst du außerdem jederzeit in den Einstellungen freischalten.
+Ja. Alles, was du vor 2.1 gekauft hast, bleibt für immer und ohne Zusatzkosten deins: alle 34 Klänge, der 3-Spuren-Mixer, bis zu 8 gespeicherte Mixe mit Covern, der 120-Minuten-Einschlaf-Timer und Siri-Kurzbefehle, plus ein kostenloser Slot für einen eigenen Klang als Dankeschön. Alle weiteren Pro-Funktionen kannst du außerdem jederzeit in den Einstellungen freischalten.
+
+**Kann ich meine eigenen Audiodateien importieren?**
+
+Ja. Mit Dreamwave Pro kannst du persönliche M4A-, MP3-, WAV- oder AIFF-Audiodateien in Dreamwave importieren und in jedem eigenen Mix mit den enthaltenen Klängen kombinieren. Early Adopter erhalten einen kostenlosen Slot für einen eigenen Klang. Jede importierte Datei bleibt zu 100 % lokal auf deinem Gerät und wird nie hochgeladen.
+
+**Wie funktioniert der Organisationszugang?**
+
+Wenn dein Arbeitgeber oder eine Partnerorganisation Dreamwave Radio bereitstellt, öffne die Einstellungen und gib den erhaltenen Zugangscode ein, um Dreamwave Pro freizuschalten. Die Aktivierung prüft den Code einmalig ohne Konto oder persönliche Identität, danach läuft die App weiterhin offline.
 
 **Warum heißt die App auf meinem Homescreen Dreamwave?**
 
